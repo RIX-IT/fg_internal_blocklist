@@ -1,6 +1,9 @@
+23.234.72.0/24 # United States | California | tzulo, inc.
 23.234.73.0/24 # United States | California | tzulo, inc.
 23.234.74.0/24 # United States | California | tzulo, inc.
+23.234.96.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.97.0/24 # United States | District of Columbia | tzulo, inc.
+23.234.99.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.104.0/24 # United States | Texas | tzulo, inc.
 23.234.105.0/24 # United States | Texas | tzulo, inc.
 23.234.107.0/24 # United States | Texas | tzulo, inc.
@@ -10,7 +13,6 @@
 45.134.142.0/24 # United States | Florida | Datacamp Limited
 68.235.46.0/24 # United States | Illinois | tzulo, inc.
 85.203.54.0/24 # United States | California | SB Professional Services
-89.45.4.0/24 # United States | California | M247 Europe SRL
 135.136.36.0/24 # United States | Florida | M247 Europe SRL
 138.199.43.0/24 # United States | Washington | Datacamp Limited
 155.2.191.0/24 # United States | Ohio | Host Universal Pty Ltd
@@ -43,7 +45,6 @@
 23.144.160.222/32 # United States | California | SB Professional Services
 23.144.160.250/32 # United States | California | SB Professional Services
 23.159.216.220/32 # United States | California | Byte Node LLC
-23.165.8.116/32 # United States | New York | Etherware Solutions LLC
 23.165.8.169/32 # United States | New York | Etherware Solutions LLC
 23.165.8.194/32 # United States | New York | Etherware Solutions LLC
 23.165.56.141/32 # United States | New York | Infocrest Systems LLC
@@ -52,10 +53,6 @@
 23.165.56.208/32 # United States | New York | Infocrest Systems LLC
 23.168.216.126/32 # United States | California | Hayashimo LLC
 23.227.196.107/32 # United States | Illinois | Hivelocity, Inc.
-23.234.72.63/32 # United States | California | tzulo, inc.
-23.234.72.168/32 # United States | California | tzulo, inc.
-23.234.72.176/32 # United States | California | tzulo, inc.
-23.234.72.254/32 # United States | California | tzulo, inc.
 23.234.75.42/32 # United States | California | tzulo, inc.
 23.234.75.120/32 # United States | California | tzulo, inc.
 23.234.75.221/32 # United States | California | tzulo, inc.
@@ -63,23 +60,18 @@
 23.234.77.39/32 # United States | North Carolina | tzulo, inc.
 23.234.80.246/32 # United States | Washington | tzulo, inc.
 23.234.88.240/32 # United States | Arizona | tzulo, inc.
-23.234.96.106/32 # United States | District of Columbia | tzulo, inc.
-23.234.96.111/32 # United States | District of Columbia | tzulo, inc.
-23.234.96.215/32 # United States | District of Columbia | tzulo, inc.
-23.234.96.227/32 # United States | District of Columbia | tzulo, inc.
+23.234.92.254/32 # United States | California | tzulo, inc.
 23.234.98.89/32 # United States | District of Columbia | tzulo, inc.
 23.234.98.92/32 # United States | District of Columbia | tzulo, inc.
 23.234.98.125/32 # United States | District of Columbia | tzulo, inc.
 23.234.98.165/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.39/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.50/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.178/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.249/32 # United States | District of Columbia | tzulo, inc.
 23.234.106.56/32 # United States | Texas | tzulo, inc.
 23.234.106.197/32 # United States | Texas | tzulo, inc.
 23.234.106.237/32 # United States | Texas | tzulo, inc.
+23.234.110.38/32 # United States | Georgia | tzulo, inc.
+23.234.112.154/32 # United States | Utah | tzulo, inc.
 23.234.113.77/32 # United States | Utah | tzulo, inc.
-23.234.117.156/32 # United States | Missouri | tzulo, inc.
+23.234.119.165/32 # United States | Missouri | tzulo, inc.
 31.42.184.213/32 # Ukraine | Kyiv | Virtual Systems LLC
 31.56.197.72/32 # Latvia | Riga | CGI GLOBAL LIMITED
 31.57.129.23/32 # Romania | Bucharest | FIVE CYBER HOST SECURITY S.R.L.
@@ -169,7 +161,8 @@
 72.23.77.35/32 # United States | Pennsylvania | Armstrong
 77.83.39.211/32 # Netherlands | North Holland | KPROHOST LLC
 77.90.153.30/32 # Germany | Schleswig-Holstein | British Telecommunications PLC
-79.127.217.52/32 # United States | California | Datacamp Limited
+79.127.217.44/32 # United States | California | Datacamp Limited
+79.127.222.196/32 # United States | Texas | Datacamp Limited
 79.127.222.204/32 # United States | Texas | Datacamp Limited
 79.127.222.218/32 # United States | Texas | Datacamp Limited
 79.133.56.90/32 # Germany | Hessen | Ultahost, Inc.
@@ -189,6 +182,10 @@
 87.249.134.32/32 # United States | Illinois | Datacamp Limited
 87.249.134.39/32 # United States | Illinois | Datacamp Limited
 89.44.80.7/32 # United Arab Emirates | Dubai | HZ Hosting Ltd
+89.45.4.181/32 # United States | California | M247 Europe SRL
+89.45.4.225/32 # United States | California | M247 Europe SRL
+89.45.4.234/32 # United States | California | M247 Europe SRL
+89.45.4.238/32 # United States | California | M247 Europe SRL
 89.124.96.27/32 # Netherlands | North Holland | SERVERS TECH FZCO
 89.195.5.18/32 # United States | California | Mongodb, Inc.
 91.84.109.86/32 # Netherlands | Provincie Noord-Holland | SERVERS TECH FZCO
@@ -210,7 +207,6 @@
 103.27.110.232/32 # Hong Kong | Hong Kong | Hong Kong San Ai Net Int l Limited
 103.81.230.49/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.230.94/32 # United States | District of Columbia | HostRoyale Technolo...
-103.81.231.84/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.231.211/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.231.212/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.231.221/32 # United States | District of Columbia | HostRoyale Technolo...
@@ -245,9 +241,8 @@
 134.175.71.50/32 # China | Guangdong Sheng | Shenzhen Tencent Computer System...
 134.195.91.224/32 # United States | California | Hosthatch, LLC
 134.209.82.225/32 # Netherlands | Provincie Noord-Holland | DigitalOcean, LLC
-135.136.54.75/32 # United States | Illinois | M247 Europe SRL
+135.136.54.37/32 # United States | Illinois | M247 Europe SRL
 135.136.54.124/32 # United States | Illinois | M247 Europe SRL
-135.136.54.168/32 # United States | Illinois | M247 Europe SRL
 135.136.58.168/32 # United Kingdom | England | M247 Europe SRL
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
 138.249.28.146/32 # Germany | Land Berlin | Ivanov Vitaliy Sergeevich
@@ -281,11 +276,9 @@
 144.172.115.130/32 # United States | Utah | RouterHosting LLC
 144.172.115.212/32 # United States | Utah | Routerhosting LLC
 146.70.132.75/32 # United Kingdom | England | M247 Europe SRL
-146.70.168.200/32 # United States | New York | M247 Europe SRL
 146.70.172.77/32 # United States | California | M247 Europe SRL
 146.70.173.98/32 # United States | California | M247 Europe SRL
 146.70.173.117/32 # United States | California | M247 Europe SRL
-146.70.187.251/32 # United States | Florida | M247 Europe SRL
 147.78.241.239/32 # Germany | Nordrhein-Westfalen | Owl Limited
 149.40.50.111/32 # United States | Massachusetts | Datacamp Limited
 149.40.50.121/32 # United States | Massachusetts | Datacamp Limited
@@ -450,6 +443,7 @@
 170.205.31.28/32 # United States | California | Advin Services LLC
 172.67.174.137/32 # United States | California | Cloudflare, Inc.
 172.86.89.51/32 # United States | Texas | Routerhosting LLC
+173.249.253.96/32 # United States | Illinois | tzulo, inc.
 173.249.253.106/32 # United States | Illinois | tzulo, inc.
 173.249.253.194/32 # United States | Illinois | tzulo, inc.
 173.255.229.72/32 # United States | New Jersey | Akamai Technologies, Inc.
@@ -541,7 +535,6 @@
 194.61.120.233/32 # Netherlands | Provincie Noord-Holland | BlueVPS OU
 194.126.179.104/32 # Egypt | Cairo Governorate | HostRoyale Technologies Pvt Ltd
 194.126.179.153/32 # Egypt | Cairo Governorate | HostRoyale Technologies Pvt Ltd
-194.126.179.242/32 # Egypt | Cairo Governorate | HostRoyale Technologies Pvt Ltd
 194.156.103.193/32 # Armenia | Yerevan | Perviy TSOD LLC
 194.164.172.158/32 # Spain | Madrid | IONOS SE
 195.3.222.251/32 # Poland | Masovian Voivodeship | Mevspace Sp. Z O.O.
