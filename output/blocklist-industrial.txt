@@ -6,9 +6,9 @@
 23.234.96.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.97.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.98.0/24 # United States | District of Columbia | tzulo, inc.
+23.234.99.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.104.0/24 # United States | Texas | tzulo, inc.
 23.234.105.0/24 # United States | Texas | tzulo, inc.
-23.234.107.0/24 # United States | Texas | tzulo, inc.
 37.19.200.0/24 # United States | Texas | Datacamp Limited
 37.19.210.0/24 # United States | Colorado | Datacamp Limited
 37.19.221.0/24 # United States | Texas | Datacamp Limited
@@ -16,10 +16,10 @@
 68.235.46.0/24 # United States | Illinois | tzulo, inc.
 79.127.222.0/24 # United States | Texas | Datacamp Limited
 85.203.54.0/24 # United States | California | SB Professional Services
-89.45.4.0/24 # United States | California | M247 Europe SRL
 135.136.36.0/24 # United States | Florida | M247 Europe SRL
 155.2.191.0/24 # United States | Ohio | Host Universal Pty Ltd
 173.249.252.0/24 # United States | Illinois | tzulo, inc.
+173.249.253.0/24 # United States | Illinois | tzulo, inc.
 173.249.254.0/24 # United States | California | tzulo, inc.
 173.249.255.0/24 # United States | Illinois | tzulo, inc.
 193.37.254.0/24 # United States | Arizona | M247 Europe SRL
@@ -48,18 +48,15 @@
 23.144.160.207/32 # United States | California | SB Professional Services
 23.144.160.222/32 # United States | California | SB Professional Services
 23.144.160.250/32 # United States | California | SB Professional Services
-23.168.216.126/32 # United States | California | Hayashimo LLC
+23.159.216.220/32 # United States | California | Byte Node LLC
 23.227.196.107/32 # United States | Illinois | Hivelocity, Inc.
 23.234.72.73/32 # United States | California | tzulo, inc.
 23.234.72.168/32 # United States | California | tzulo, inc.
 23.234.72.176/32 # United States | California | tzulo, inc.
 23.234.72.254/32 # United States | California | tzulo, inc.
 23.234.77.39/32 # United States | North Carolina | tzulo, inc.
+23.234.80.246/32 # United States | Washington | tzulo, inc.
 23.234.92.254/32 # United States | California | tzulo, inc.
-23.234.99.39/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.89/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.178/32 # United States | District of Columbia | tzulo, inc.
-23.234.99.249/32 # United States | District of Columbia | tzulo, inc.
 23.234.101.153/32 # United States | New York | tzulo, inc.
 23.234.102.227/32 # United States | New York | tzulo, inc.
 23.234.103.203/32 # United States | New York | tzulo, inc.
@@ -67,12 +64,13 @@
 23.234.106.81/32 # United States | Texas | tzulo, inc.
 23.234.106.197/32 # United States | Texas | tzulo, inc.
 23.234.106.237/32 # United States | Texas | tzulo, inc.
-23.234.109.207/32 # United States | Georgia | tzulo, inc.
-23.234.110.38/32 # United States | Georgia | tzulo, inc.
-23.234.110.200/32 # United States | Georgia | tzulo, inc.
+23.234.107.56/32 # United States | Texas | tzulo, inc.
+23.234.107.84/32 # United States | Texas | tzulo, inc.
+23.234.107.209/32 # United States | Texas | tzulo, inc.
+23.234.107.224/32 # United States | Texas | tzulo, inc.
 23.234.113.77/32 # United States | Utah | tzulo, inc.
 23.234.114.104/32 # United States | Utah | tzulo, inc.
-23.234.119.165/32 # United States | Missouri | tzulo, inc.
+23.234.116.226/32 # United States | Missouri | tzulo, inc.
 31.42.184.213/32 # Ukraine | Kyiv | Virtual Systems LLC
 31.56.197.72/32 # Latvia | Riga | CGI GLOBAL LIMITED
 31.57.129.23/32 # Romania | Bucharest | FIVE CYBER HOST SECURITY S.R.L.
@@ -121,7 +119,6 @@
 45.141.21.130/32 # France | Provence-Alpes-Cote d'Azur | Stellar Group SAS
 45.148.10.212/32 # Netherlands | North Holland | TECHOFF SRV LIMITED
 45.151.91.187/32 # Seychelles | Mahe | Ip Vendetta Inc.
-45.153.102.199/32 # United States | District of Columbia | HostRoyale Technolo...
 45.153.227.213/32 # Germany | Land Berlin | Clouvider Limited
 45.159.85.186/32 # Germany | Baden-Wurttemberg | Clouvider Limited
 45.221.64.224/32 # Seychelles | Mahe | internet security
@@ -155,7 +152,6 @@
 64.226.124.190/32 # Germany | Hessen | DigitalOcean, LLC
 66.78.40.107/32 # United States | Washington | Aokigahara SRL
 66.179.94.117/32 # United States | Pennsylvania | IONOS SE
-66.234.159.193/32 # United States | Illinois | M247 Europe SRL
 66.234.159.208/32 # United States | Illinois | M247 Europe SRL
 66.234.159.222/32 # United States | Illinois | M247 Europe SRL
 67.217.57.240/32 # United States | New Jersey | Interserver, INC
@@ -179,11 +175,13 @@
 85.137.53.71/32 # Netherlands | Provincie Noord-Holland | Sollutium Eu Sp Z....
 86.54.24.25/32 # Latvia | Vidzeme | Noyobzoda Faridduni Saidilhom
 87.106.191.217/32 # Germany | Hesse | IONOS SE
-87.249.134.23/32 # United States | Illinois | Datacamp Limited
 87.249.134.25/32 # United States | Illinois | Datacamp Limited
-87.249.134.32/32 # United States | Illinois | Datacamp Limited
 87.249.134.39/32 # United States | Illinois | Datacamp Limited
 89.44.80.7/32 # United Arab Emirates | Dubai | HZ Hosting Ltd
+89.45.4.181/32 # United States | California | M247 Europe SRL
+89.45.4.225/32 # United States | California | M247 Europe SRL
+89.45.4.238/32 # United States | California | M247 Europe SRL
+89.45.4.243/32 # United States | California | M247 Europe SRL
 89.124.96.27/32 # Netherlands | North Holland | SERVERS TECH FZCO
 89.195.5.18/32 # United States | California | Mongodb, Inc.
 91.84.109.86/32 # Netherlands | Provincie Noord-Holland | SERVERS TECH FZCO
@@ -203,7 +201,6 @@
 95.85.237.196/32 # Germany | Hessen | MHost LLC
 101.201.173.184/32 # China | Beijing | Hangzhou Alibaba Advertising Co.,Ltd.
 103.27.110.232/32 # Hong Kong | Hong Kong | Hong Kong San Ai Net Int l Limited
-103.81.230.49/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.230.94/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.231.211/32 # United States | District of Columbia | HostRoyale Technolo...
 103.81.231.221/32 # United States | District of Columbia | HostRoyale Technolo...
@@ -242,7 +239,7 @@
 135.136.54.124/32 # United States | Illinois | M247 Europe SRL
 135.136.58.168/32 # United Kingdom | England | M247 Europe SRL
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
-138.199.43.70/32 # United States | Washington | Datacamp Limited
+138.199.43.73/32 # United States | Washington | Datacamp Limited
 138.199.43.81/32 # United States | Washington | Datacamp Limited
 138.199.43.97/32 # United States | Washington | Datacamp Limited
 138.249.28.146/32 # Germany | Land Berlin | Ivanov Vitaliy Sergeevich
@@ -277,6 +274,7 @@
 144.172.115.212/32 # United States | Utah | Routerhosting LLC
 146.70.132.75/32 # United Kingdom | England | M247 Europe SRL
 146.70.165.86/32 # United States | New York | M247 Europe SRL
+146.70.165.140/32 # United States | New York | M247 Europe SRL
 146.70.168.200/32 # United States | New York | M247 Europe SRL
 146.70.172.77/32 # United States | California | M247 Europe SRL
 146.70.173.98/32 # United States | California | M247 Europe SRL
@@ -447,10 +445,6 @@
 170.205.31.28/32 # United States | California | Advin Services LLC
 172.67.174.137/32 # United States | California | Cloudflare, Inc.
 172.86.89.51/32 # United States | Texas | Routerhosting LLC
-173.249.253.96/32 # United States | Illinois | tzulo, inc.
-173.249.253.106/32 # United States | Illinois | tzulo, inc.
-173.249.253.191/32 # United States | Illinois | tzulo, inc.
-173.249.253.194/32 # United States | Illinois | tzulo, inc.
 173.255.229.72/32 # United States | New Jersey | Akamai Technologies, Inc.
 176.125.242.155/32 # Republic of Moldova | Chisinau | ALEXHOST SRL
 177.1.48.77/32 # United States | New York | Clouvider Limited
@@ -529,6 +523,7 @@
 192.255.141.13/32 # United States | Texas | HostPapa
 193.26.115.42/32 # United States | Florida | 1337 Services GmbH
 193.29.57.37/32 # Germany | Hessen | Michael Sebastian Schinzel trading as I...
+193.32.249.175/32 # Netherlands | Provincie Noord-Holland | 31173 Services AB
 193.33.188.26/32 # Germany | Land Berlin | Clouvider Limited
 193.33.188.140/32 # Germany | Land Berlin | Clouvider Limited
 193.233.126.43/32 # Netherlands | North Holland | Digital Hosting Provider LLC
