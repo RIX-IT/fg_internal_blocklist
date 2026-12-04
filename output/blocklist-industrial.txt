@@ -2,7 +2,6 @@
 23.165.8.0/24 # United States | New York | Etherware Solutions LLC
 23.165.56.0/24 # United States | New York | Infocrest Systems LLC
 23.234.72.0/24 # United States | California | tzulo, inc.
-23.234.73.0/24 # United States | California | tzulo, inc.
 23.234.75.0/24 # United States | California | tzulo, inc.
 23.234.96.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.97.0/24 # United States | District of Columbia | tzulo, inc.
@@ -14,6 +13,7 @@
 45.134.140.0/24 # United States | Georgia | Datacamp Limited
 85.203.54.0/24 # United States | California | SB Professional Services
 89.45.4.0/24 # United States | California | M247 Europe SRL
+135.136.36.0/24 # United States | Florida | M247 Europe SRL
 135.136.54.0/24 # United States | Illinois | M247 Europe SRL
 155.2.191.0/24 # United States | Ohio | Host Universal Pty Ltd
 169.150.203.0/24 # United States | California | Datacamp Limited
@@ -34,18 +34,19 @@
 18.191.249.21/32 # United States | Ohio | Amazon.com, Inc.
 20.15.145.84/32 # United States | Iowa | Microsoft Corporation
 23.27.143.20/32 # United States | New York | Evoxt Sdn. Bhd.
-23.168.216.106/32 # United States | California | Hayashimo LLC
 23.168.216.203/32 # United States | California | Hayashimo LLC
 23.227.196.107/32 # United States | Illinois | Hivelocity, Inc.
+23.234.73.115/32 # United States | California | tzulo, inc.
+23.234.73.201/32 # United States | California | tzulo, inc.
+23.234.73.223/32 # United States | California | tzulo, inc.
+23.234.73.254/32 # United States | California | tzulo, inc.
+23.234.74.65/32 # United States | California | tzulo, inc.
 23.234.74.83/32 # United States | California | tzulo, inc.
 23.234.74.184/32 # United States | California | tzulo, inc.
-23.234.77.39/32 # United States | North Carolina | tzulo, inc.
+23.234.74.217/32 # United States | California | tzulo, inc.
 23.234.78.84/32 # United States | North Carolina | tzulo, inc.
 23.234.78.209/32 # United States | North Carolina | tzulo, inc.
-23.234.80.77/32 # United States | Washington | tzulo, inc.
 23.234.80.201/32 # United States | Washington | tzulo, inc.
-23.234.80.246/32 # United States | Washington | tzulo, inc.
-23.234.88.240/32 # United States | Arizona | tzulo, inc.
 23.234.89.57/32 # United States | Arizona | tzulo, inc.
 23.234.89.125/32 # United States | Arizona | tzulo, inc.
 23.234.91.154/32 # United States | Arizona | tzulo, inc.
@@ -55,7 +56,6 @@
 23.234.99.222/32 # United States | District of Columbia | tzulo, inc.
 23.234.99.249/32 # United States | District of Columbia | tzulo, inc.
 23.234.103.84/32 # United States | New York | tzulo, inc.
-23.234.109.207/32 # United States | Georgia | tzulo, inc.
 23.234.112.235/32 # United States | Utah | tzulo, inc.
 23.234.116.120/32 # United States | Missouri | tzulo, inc.
 23.234.117.156/32 # United States | Missouri | tzulo, inc.
@@ -69,6 +69,7 @@
 31.220.109.219/32 # United States | Arizona | Hostinger International Limited
 37.19.200.145/32 # United States | Texas | Datacamp Limited
 37.19.200.148/32 # United States | Texas | Datacamp Limited
+37.19.200.152/32 # United States | Texas | Datacamp Limited
 37.19.200.163/32 # United States | Texas | Datacamp Limited
 37.120.133.231/32 # United Kingdom | England | M247 Europe SRL
 37.120.247.228/32 # Romania | Bucharest | M247 Europe SRL
@@ -99,6 +100,7 @@
 45.131.214.101/32 # Germany | Hessen | MHost LLC
 45.132.51.185/32 # Germany | Schleswig-Holstein | Clouvider Limited
 45.132.207.55/32 # Germany | Land Berlin | Clouvider Limited
+45.134.142.201/32 # United States | Florida | Datacamp Limited
 45.136.69.46/32 # Germany | Land Berlin | Clouvider Limited
 45.136.248.15/32 # Germany | Land Berlin | Clouvider Limited
 45.136.248.250/32 # Germany | Land Berlin | Clouvider Limited
@@ -145,14 +147,12 @@
 66.234.159.222/32 # United States | Illinois | M247 Europe SRL
 67.217.57.240/32 # United States | New Jersey | Interserver, INC
 68.178.160.183/32 # Singapore | Central Singapore | GoDaddy.com, LLC
-68.235.46.202/32 # United States | Illinois | tzulo, inc.
 69.67.173.30/32 # Romania | Bucharest | Bl Networks
 72.23.77.35/32 # United States | Pennsylvania | Armstrong
 77.83.39.211/32 # Netherlands | North Holland | KPROHOST LLC
 77.91.71.16/32 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
 77.91.71.34/32 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
 77.91.71.35/32 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
-79.127.217.41/32 # United States | California | Datacamp Limited
 79.127.217.42/32 # United States | California | Datacamp Limited
 79.127.222.204/32 # United States | Texas | Datacamp Limited
 79.133.56.90/32 # Germany | Hessen | Ultahost, Inc.
@@ -223,10 +223,6 @@
 134.209.82.225/32 # Netherlands | Provincie Noord-Holland | DigitalOcean, LLC
 135.136.19.243/32 # Germany | Hessen | M247 Europe SRL
 135.136.22.125/32 # United Kingdom | England | M247 Europe SRL
-135.136.36.50/32 # United States | Florida | M247 Europe SRL
-135.136.36.107/32 # United States | Florida | M247 Europe SRL
-135.136.36.116/32 # United States | Florida | M247 Europe SRL
-135.136.36.118/32 # United States | Florida | M247 Europe SRL
 135.136.58.168/32 # United Kingdom | England | M247 Europe SRL
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
 138.199.43.83/32 # United States | Washington | Datacamp Limited
@@ -261,7 +257,6 @@
 144.172.115.212/32 # United States | Utah | Routerhosting LLC
 146.70.132.75/32 # United Kingdom | England | M247 Europe SRL
 146.70.165.138/32 # United States | New York | M247 Europe SRL
-146.70.165.140/32 # United States | New York | M247 Europe SRL
 146.70.165.177/32 # United States | New York | M247 Europe SRL
 146.70.168.104/32 # United States | New York | M247 Europe SRL
 146.70.168.170/32 # United States | New York | M247 Europe SRL
@@ -442,6 +437,7 @@
 173.249.252.92/32 # United States | Illinois | tzulo, inc.
 173.249.252.184/32 # United States | Illinois | tzulo, inc.
 173.249.255.85/32 # United States | Illinois | tzulo, inc.
+173.249.255.180/32 # United States | Illinois | tzulo, inc.
 173.249.255.218/32 # United States | Illinois | tzulo, inc.
 173.249.255.228/32 # United States | Illinois | tzulo, inc.
 176.125.242.155/32 # Republic of Moldova | Chisinau | ALEXHOST SRL
@@ -537,6 +533,7 @@
 195.82.146.180/32 # Estonia | Harju maakond | Vault Dweller OU
 195.82.147.188/32 # Estonia | Harju maakond | Vault Dweller OU
 195.133.38.33/32 # Netherlands | Noord-Holland | NKtelecom INC
+195.182.16.183/32 # Germany | Hessen | Amarutu Technology Ltd
 196.251.86.145/32 # Netherlands | North Holland | internet security cheapy.host
 196.251.116.219/32 # Netherlands | North Holland | internet secuirty Nybula
 198.13.159.44/32 # Netherlands | North Holland | Bl Networks
