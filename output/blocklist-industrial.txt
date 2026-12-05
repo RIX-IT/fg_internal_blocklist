@@ -11,9 +11,8 @@
 23.234.105.0/24 # United States | Texas | tzulo, inc.
 23.234.106.0/24 # United States | Texas | tzulo, inc.
 23.234.107.0/24 # United States | Texas | tzulo, inc.
-37.19.200.0/24 # United States | Texas | Datacamp Limited
 85.203.54.0/24 # United States | California | SB Professional Services
-135.136.36.0/24 # United States | Florida | M247 Europe SRL
+89.45.4.0/24 # United States | California | M247 Europe SRL
 135.136.54.0/24 # United States | Illinois | M247 Europe SRL
 155.2.191.0/24 # United States | Ohio | Host Universal Pty Ltd
 173.249.252.0/24 # United States | Illinois | tzulo, inc.
@@ -43,7 +42,7 @@
 23.234.73.223/32 # United States | California | tzulo, inc.
 23.234.73.254/32 # United States | California | tzulo, inc.
 23.234.74.65/32 # United States | California | tzulo, inc.
-23.234.74.83/32 # United States | California | tzulo, inc.
+23.234.74.176/32 # United States | California | tzulo, inc.
 23.234.74.184/32 # United States | California | tzulo, inc.
 23.234.74.217/32 # United States | California | tzulo, inc.
 23.234.78.84/32 # United States | North Carolina | tzulo, inc.
@@ -51,6 +50,7 @@
 23.234.80.201/32 # United States | Washington | tzulo, inc.
 23.234.89.57/32 # United States | Arizona | tzulo, inc.
 23.234.91.154/32 # United States | Arizona | tzulo, inc.
+23.234.92.176/32 # United States | California | tzulo, inc.
 23.234.92.237/32 # United States | California | tzulo, inc.
 23.234.101.105/32 # United States | New York | tzulo, inc.
 23.234.103.84/32 # United States | New York | tzulo, inc.
@@ -64,6 +64,12 @@
 31.57.129.23/32 # Romania | Bucharest | FIVE CYBER HOST SECURITY S.R.L.
 31.57.243.154/32 # United States | Illinois | Latitude.sh LTDA
 31.220.109.219/32 # United States | Arizona | Hostinger International Limited
+37.19.200.146/32 # United States | Texas | Datacamp Limited
+37.19.200.148/32 # United States | Texas | Datacamp Limited
+37.19.200.152/32 # United States | Texas | Datacamp Limited
+37.19.200.163/32 # United States | Texas | Datacamp Limited
+37.19.210.18/32 # United States | Colorado | Datacamp Limited
+37.19.210.31/32 # United States | Colorado | Datacamp Limited
 37.120.133.231/32 # United Kingdom | England | M247 Europe SRL
 37.120.247.228/32 # Romania | Bucharest | M247 Europe SRL
 37.187.156.93/32 # France | Hauts-de-France | OVH SAS
@@ -93,7 +99,6 @@
 45.131.214.101/32 # Germany | Hessen | MHost LLC
 45.132.51.185/32 # Germany | Schleswig-Holstein | Clouvider Limited
 45.132.207.55/32 # Germany | Land Berlin | Clouvider Limited
-45.134.140.132/32 # United States | Georgia | Datacamp Limited
 45.134.140.134/32 # United States | Georgia | Datacamp Limited
 45.134.140.145/32 # United States | Georgia | Datacamp Limited
 45.134.140.150/32 # United States | Georgia | Datacamp Limited
@@ -149,6 +154,8 @@
 77.91.71.34/32 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
 77.91.71.35/32 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
 79.127.217.42/32 # United States | California | Datacamp Limited
+79.127.217.53/32 # United States | California | Datacamp Limited
+79.127.222.218/32 # United States | Texas | Datacamp Limited
 79.133.56.90/32 # Germany | Hessen | Ultahost, Inc.
 79.141.161.139/32 # United States | Illinois | HZ Hosting Ltd
 80.66.197.105/32 # Germany | Nordrhein-Westfalen | Owl Limited
@@ -164,13 +171,10 @@
 86.54.24.25/32 # Latvia | Vidzeme | Noyobzoda Faridduni Saidilhom
 87.106.191.217/32 # Germany | Hesse | IONOS SE
 87.249.134.20/32 # United States | Illinois | Datacamp Limited
+87.249.134.29/32 # United States | Illinois | Datacamp Limited
 87.249.134.30/32 # United States | Illinois | Datacamp Limited
 87.249.134.32/32 # United States | Illinois | Datacamp Limited
 89.44.80.7/32 # United Arab Emirates | Dubai | HZ Hosting Ltd
-89.45.4.164/32 # United States | California | M247 Europe SRL
-89.45.4.181/32 # United States | California | M247 Europe SRL
-89.45.4.224/32 # United States | California | M247 Europe SRL
-89.45.4.225/32 # United States | California | M247 Europe SRL
 89.124.96.27/32 # Netherlands | North Holland | SERVERS TECH FZCO
 89.195.5.18/32 # United States | California | Mongodb, Inc.
 91.92.240.100/32 # Germany | Hessen | Omegatech LTD
@@ -198,7 +202,6 @@
 107.170.35.225/32 # United States | New Jersey | DigitalOcean, LLC
 107.189.26.194/32 # Netherlands | Provincie Noord-Holland | RouterHosting LLC
 109.104.153.203/32 # Netherlands | North Holland | Brainstorm Network, INC
-109.234.38.26/32 # Netherlands | Provincie Noord-Holland | SERVERS TECH FZCO
 110.92.64.17/32 # Hong Kong | Hong Kong | Hk Kwaifong Group Limited
 110.92.64.117/32 # Hong Kong | Hong Kong | Hk Kwaifong Group Limited
 110.185.104.180/32 # China | Sichuan | Chinanet Sichuan Telecom Internet Data C...
@@ -220,6 +223,10 @@
 134.209.82.225/32 # Netherlands | Provincie Noord-Holland | DigitalOcean, LLC
 135.136.19.243/32 # Germany | Hessen | M247 Europe SRL
 135.136.22.125/32 # United Kingdom | England | M247 Europe SRL
+135.136.36.50/32 # United States | Florida | M247 Europe SRL
+135.136.36.107/32 # United States | Florida | M247 Europe SRL
+135.136.36.116/32 # United States | Florida | M247 Europe SRL
+135.136.36.118/32 # United States | Florida | M247 Europe SRL
 135.136.58.168/32 # United Kingdom | England | M247 Europe SRL
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
 138.199.43.85/32 # United States | Washington | Datacamp Limited
@@ -243,6 +250,7 @@
 142.93.242.144/32 # United States | New Jersey | Digitalocean, LLC
 143.198.7.94/32 # United States | New Jersey | DigitalOcean, LLC
 143.198.19.135/32 # United States | New Jersey | Digitalocean, LLC
+143.244.47.74/32 # United States | New York | Datacamp Limited
 143.244.47.84/32 # United States | New York | Datacamp Limited
 144.31.53.78/32 # Finland | Mainland Finland | Vpspay Networks LTD
 144.31.221.179/32 # Germany | Hesse | Kyonix Networks Limited
@@ -255,8 +263,6 @@
 144.172.115.212/32 # United States | Utah | Routerhosting LLC
 146.70.132.75/32 # United Kingdom | England | M247 Europe SRL
 146.70.165.138/32 # United States | New York | M247 Europe SRL
-146.70.165.177/32 # United States | New York | M247 Europe SRL
-146.70.168.104/32 # United States | New York | M247 Europe SRL
 146.70.171.77/32 # United States | New York | M247 Europe SRL
 146.70.172.77/32 # United States | California | M247 Europe SRL
 146.70.173.87/32 # United States | California | M247 Europe SRL
@@ -264,14 +270,13 @@
 146.70.173.117/32 # United States | California | M247 Europe SRL
 146.70.173.190/32 # United States | California | M247 Europe SRL
 146.70.187.76/32 # United States | Florida | M247 Europe SRL
-146.70.211.10/32 # United States | Texas | M247 Europe SRL
 147.78.240.133/32 # Germany | Hessen | Owl Limited
 147.78.240.162/32 # Germany | Hessen | Owl Limited
 147.78.241.132/32 # Germany | Nordrhein-Westfalen | Owl Limited
 147.78.241.239/32 # Germany | Nordrhein-Westfalen | Owl Limited
 149.40.50.103/32 # United States | Massachusetts | Datacamp Limited
+149.40.50.111/32 # United States | Massachusetts | Datacamp Limited
 149.40.50.114/32 # United States | Massachusetts | Datacamp Limited
-149.40.50.121/32 # United States | Massachusetts | Datacamp Limited
 149.40.50.122/32 # United States | Massachusetts | Datacamp Limited
 152.233.51.41/32 # Germany | Land Berlin | Datacamp Limited
 152.233.51.88/32 # Germany | Land Berlin | Datacamp Limited
