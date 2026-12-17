@@ -1,4 +1,3 @@
-45.134.142.0/24 # United States | Florida | Datacamp Limited
 135.136.101.0/24 # United States | Texas | M247 Europe SRL
 155.2.191.0/24 # United States | Ohio | Host Universal Pty Ltd
 1.4.172.74/32 # Thailand | Krung Thep Maha Nakhon | TOT Public Company Lim...
@@ -88,6 +87,7 @@
 23.244.230.121/32 # United States | West Virginia | Breezeline
 24.134.155.169/32 # Germany | Bavaria | Vodafone GmbH
 27.12.223.157/32 # China | Chongqing Shi | CHINA UNICOM China169 Backbone
+27.33.157.142/32 # Australia | Western Australia | TPG Internet Pty Ltd
 27.54.59.180/32 # Singapore | Central Singapore | Starhub Ltd.
 27.115.71.94/32 # China | Shanghai | China Unicom Shanghai network
 27.142.194.252/32 # Japan | Osaka | JCOM Co., Ltd.
@@ -123,10 +123,9 @@
 36.233.71.215/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.239.1.178/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.41.245/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
-37.19.200.146/32 # United States | Texas | Datacamp Limited
 37.19.200.150/32 # United States | Texas | Datacamp Limited
+37.19.200.159/32 # United States | Texas | Datacamp Limited
 37.19.210.8/32 # United States | Colorado | Datacamp Limited
-37.19.210.31/32 # United States | Colorado | Datacamp Limited
 37.19.221.147/32 # United States | Texas | Datacamp Limited
 37.19.221.168/32 # United States | Texas | Datacamp Limited
 37.120.247.228/32 # Romania | Bucharest | M247 Europe SRL
@@ -138,6 +137,7 @@
 37.221.66.27/32 # Republic of Moldova | Chisinau | AVA HOST SRL
 37.221.66.174/32 # Republic of Moldova | Chisinau | AVA HOST SRL
 37.233.27.58/32 # Moldova | Municipiul Chisinau | StarNet Solutii SRL
+38.21.176.17/32 # France | Ile-de-France | KISSGROUP SAS
 38.134.148.238/32 # United States | New Jersey | Cogent Communications, LLC
 38.146.28.75/32 # United States | California | Cogent Communications, LLC
 38.146.28.132/32 # United States | California | Cogent Communications, LLC
@@ -154,8 +154,11 @@
 41.223.228.2/32 # Tanzania | Dar es Salaam | Satcom Networks Africa
 41.223.228.4/32 # Tanzania | Dar es Salaam | Satcom Networks Africa
 42.85.250.93/32 # China | Liaoning Sheng | CHINA UNICOM China169 Backbone
+42.114.226.220/32 # Vietnam | Hanoi | FPT Telecom Company
 42.115.18.112/32 # Vietnam | Thanh Pho Da Nang | FPT Telecom Company
+42.115.103.106/32 # Vietnam | Hanoi | FPT Telecom Company
 42.115.103.227/32 # Vietnam | Hanoi | FPT Telecom Company
+42.115.174.18/32 # Vietnam | Tinh Thai Nguyen | FPT Telecom Company
 42.119.22.40/32 # Vietnam | Hanoi | FPT Telecom Company
 42.119.130.216/32 # Vietnam | Hanoi | FPT Telecom Company
 42.119.232.61/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
@@ -196,6 +199,9 @@
 45.134.140.137/32 # United States | Georgia | Datacamp Limited
 45.134.140.141/32 # United States | Georgia | Datacamp Limited
 45.134.140.152/32 # United States | Georgia | Datacamp Limited
+45.134.142.203/32 # United States | Florida | Datacamp Limited
+45.134.142.204/32 # United States | Florida | Datacamp Limited
+45.134.142.217/32 # United States | Florida | Datacamp Limited
 45.135.132.81/32 # United States | Washington | Clouvider Limited
 45.136.68.101/32 # Canada | Ontario | Clouvider Limited
 45.136.68.126/32 # Canada | Ontario | Clouvider Limited
@@ -234,12 +240,10 @@
 45.192.33.207/32 # United States | New York | Clouvider Limited
 45.192.33.214/32 # United States | New York | Clouvider Limited
 45.192.34.162/32 # United States | New York | Clouvider Limited
-45.192.34.164/32 # United States | New York | Clouvider Limited
 45.192.34.235/32 # United States | New York | Clouvider Limited
 45.192.35.9/32 # United States | New York | Clouvider Limited
 45.192.35.83/32 # United States | New York | Clouvider Limited
 45.192.35.151/32 # United States | New York | Clouvider Limited
-45.192.36.26/32 # United States | New York | Clouvider Limited
 45.192.36.39/32 # United States | New York | Clouvider Limited
 45.192.36.47/32 # United States | New York | Clouvider Limited
 45.192.37.114/32 # United States | New York | Clouvider Limited
@@ -362,6 +366,7 @@
 67.217.57.240/32 # United States | New Jersey | Interserver, INC
 68.178.160.183/32 # Singapore | Central Singapore | GoDaddy.com, LLC
 68.235.46.47/32 # United States | Illinois | tzulo, inc.
+68.235.46.178/32 # United States | Illinois | tzulo, inc.
 69.67.173.30/32 # Romania | Bucharest | Bl Networks
 71.84.64.219/32 # United States | California | Charter Communications LLC
 71.198.243.223/32 # United States | California | Comcast Cable Communications,...
@@ -399,15 +404,20 @@
 79.17.100.162/32 # Italy | Lombardia | Telecom Italia S.p.A.
 79.57.72.202/32 # Italy | Lazio | Telecom Italia S.p.A.
 79.122.105.250/32 # Hungary | Jasz-Nagykun-Szolnok | Magyar Telekom Plc.
+79.127.217.38/32 # United States | California | Datacamp Limited
+79.127.217.51/32 # United States | California | Datacamp Limited
 79.127.217.56/32 # United States | California | Datacamp Limited
 79.127.222.205/32 # United States | Texas | Datacamp Limited
 79.127.222.217/32 # United States | Texas | Datacamp Limited
 79.133.56.90/32 # Germany | Hessen | Ultahost, Inc.
 79.141.161.139/32 # United States | Illinois | HZ Hosting Ltd
+79.148.152.233/32 # Spain | Castilla-La Mancha | TELEFONICA DE ESPANA S.A.U.
 79.159.52.117/32 # Spain | Catalunya | TELEFONICA DE ESPANA S.A.U.
+79.159.61.95/32 # Spain | Catalunya | TELEFONICA DE ESPANA S.A.U.
 79.159.63.224/32 # Spain | Catalunya | TELEFONICA DE ESPANA S.A.U.
 79.167.124.49/32 # Greece | Attica | Vodafone-panafon Hellenic Telecommunicat...
 79.201.136.61/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
+79.231.195.48/32 # Germany | Bavaria | Deutsche Telekom AG
 79.231.203.65/32 # Germany | Bavaria | Deutsche Telekom AG
 80.13.7.235/32 # France | Ile-de-France | Orange S.A.
 80.14.72.223/32 # France | Bourgogne-Franche-Comte | Orange S.A.
@@ -426,6 +436,7 @@
 80.234.105.90/32 # Russian Federation | Samara Oblast | PJSC Rostelecom
 81.9.130.165/32 # Spain | Cantabria | Euskaltel S.A.
 81.9.131.54/32 # Spain | Principality of Asturias | Euskaltel S.A.
+81.9.131.79/32 # Spain | Principality of Asturias | Euskaltel S.A.
 81.177.215.15/32 # Türkiye | Istanbul | GLOBAL CONNECTIVITY SOLUTIONS LLP
 81.240.23.181/32 # Belgium | Wallonia | Proximus NV
 81.242.157.42/32 # Belgium | Wallonia | Proximus NV
@@ -445,12 +456,14 @@
 83.138.48.191/32 # United States | Kentucky | Clouvider Limited
 83.142.209.194/32 # Luxembourg | Canton Luxembourg | Ghosty Networks LLC
 83.142.209.203/32 # Luxembourg | Canton Luxembourg | Ghosty Networks LLC
+83.184.238.197/32 # Sweden | Uppsala lan [SE-03] | Tele2 Sverige AB
 84.78.201.165/32 # Spain | Catalunya | Orange Espagne SA
 84.143.80.35/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 84.166.33.49/32 # Germany | Bavaria | Deutsche Telekom AG
 84.178.175.170/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 84.194.151.8/32 # Belgium | Flanders | Telenet BV
 84.255.193.13/32 # Slovenia | Mestna Obcina Ljubljana | T-2, d.o.o.
+85.61.243.83/32 # Spain | Catalunya | Orange Espagne SA
 85.85.37.197/32 # Spain | Euskal Autonomia Erkidegoa | Euskaltel S.A.
 85.89.187.23/32 # Poland | Wojewodztwo Lodzkie | Toya sp.z.o.o
 85.90.196.155/32 # Romania | Ilfov | GREEN FLOID LLC
@@ -474,6 +487,8 @@
 87.179.113.158/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.120.72/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.120.252/32 # Germany | Saxony | Deutsche Telekom AG
+87.249.134.29/32 # United States | Illinois | Datacamp Limited
+87.249.134.34/32 # United States | Illinois | Datacamp Limited
 87.249.141.43/32 # Czechia | Kralovehradecky kraj | TTNET s.r.o.
 88.3.175.76/32 # Spain | Comunidad de Madrid | TELEFONICA DE ESPANA S.A.U.
 88.77.23.229/32 # Germany | Nordrhein-Westfalen | Vodafone GmbH
@@ -505,6 +520,7 @@
 90.238.213.240/32 # Sweden | Stockholms lan [SE-01] | Telia Company AB
 91.37.62.220/32 # Germany | Lower Saxony | Deutsche Telekom AG
 91.40.146.200/32 # Germany | Brandenburg | Deutsche Telekom AG
+91.44.133.34/32 # Germany | Bavaria | Deutsche Telekom AG
 91.67.117.22/32 # Germany | Saarland | Vodafone GmbH
 91.92.240.100/32 # Germany | Hessen | Omegatech LTD
 91.92.243.126/32 # United States | New York | Omegatech LTD
@@ -527,7 +543,9 @@
 91.247.78.138/32 # United States | New Jersey | Clouvider Limited
 91.247.78.248/32 # United States | New Jersey | Clouvider Limited
 92.19.146.140/32 # United Kingdom | England | Telecomms Remainco Limited
+92.39.19.93/32 # Germany | Nordrhein-Westfalen | BITel Gesellschaft fuer Te...
 92.40.72.244/32 # United Kingdom | England | Hutchison 3G UK Limited
+92.72.168.145/32 # Germany | Lower Saxony | Vodafone GmbH
 92.117.238.246/32 # Germany | Bavaria | 1&1 Versatel GmbH
 93.67.250.63/32 # Italy | Campania | Fastweb SpA
 93.86.95.16/32 # Serbia | Belgrade | TELEKOM SRBIJA a.d.
@@ -611,16 +629,20 @@
 110.92.64.117/32 # Hong Kong | Hong Kong | Hk Kwaifong Group Limited
 110.185.104.180/32 # China | Sichuan | Chinanet Sichuan Telecom Internet Data C...
 111.0.112.167/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
+111.68.118.131/32 # Indonesia | Java | Varnion Technology Semesta, PT
 112.5.170.217/32 # China | Fujian Sheng | China Mobile Communications Group C...
 112.17.97.174/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
 112.31.148.134/32 # China | Anhui Sheng | China Mobile Communications Group Co...
 112.80.248.27/32 # China | Jiangsu | China Unicom China1 Backbone
 112.161.113.89/32 # South Korea | Gyeonggi-do | Korea Telecom
 112.172.191.88/32 # South Korea | Gyeonggi-do | Korea Telecom
+113.23.14.107/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
 113.53.3.245/32 # Thailand | Changwat Nakhon Si Thammarat | TOT Public Compa...
 113.77.160.184/32 # China | Guangdong Sheng | No.31,Jin-rong Street
 113.128.226.18/32 # China | Shandong Sheng | No.31,Jin-rong Street
+113.161.92.148/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.168.229.174/32 # Vietnam | Tinh Ninh Binh | VNPT Corp
+113.173.63.172/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.173.192.118/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.173.197.172/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.203.154.36/32 # Spain | Comunitat Valenciana | Orange Espagne SA
@@ -634,9 +656,14 @@
 114.35.190.179/32 # Taiwan | Kaohsiung | Chunghwa Telecom Co., Ltd.
 115.20.193.119/32 # South Korea | Sejong-si | Korea Telecom
 115.78.237.146/32 # Vietnam | Ho Chi Minh City | Viettel Group
+115.85.57.234/32 # Philippines | National Capital Region | Eastern Telecommun...
 115.85.57.236/32 # Philippines | National Capital Region | Eastern Telecommun...
+115.85.57.237/32 # Philippines | National Capital Region | Eastern Telecommun...
+115.128.84.179/32 # Australia | New South Wales | TPG Internet Pty Ltd
 115.135.137.29/32 # Malaysia | Sarawak | TM TECHNOLOGY SERVICES SDN BHD
 115.171.53.215/32 # China | Beijing | China Networks Inter-Exchange
+115.171.55.161/32 # China | Beijing | China Networks Inter-Exchange
+115.171.55.239/32 # China | Beijing | China Networks Inter-Exchange
 115.190.211.216/32 # China | Beijing | Beijing Volcano Engine Technology Co., Ltd.
 115.190.244.27/32 # China | Beijing | Beijing Volcano Engine Technology Co., Ltd.
 115.192.171.226/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
@@ -663,6 +690,7 @@
 118.163.207.80/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 118.163.209.117/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 118.163.209.118/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
+118.210.152.69/32 # Australia | New South Wales | TPG Internet Pty Ltd
 119.18.2.25/32 # Australia | New South Wales | Aussie Fibre Pty Ltd
 119.117.159.12/32 # China | Liaoning Sheng | CHINA UNICOM China169 Backbone
 119.167.66.194/32 # China | Shandong Sheng | CHINA UNICOM China169 Backbone
@@ -702,6 +730,7 @@
 123.164.104.72/32 # China | Heilongjiang Sheng | No.31,Jin-rong Street
 123.184.77.41/32 # China | Liaoning Sheng | No.31,Jin-rong Street
 123.202.181.62/32 # Hong Kong | Hong Kong | Hong Kong Broadband Network Limited
+123.204.251.108/32 # Taiwan | Hsinchu | Digital United Inc.
 123.204.251.164/32 # Taiwan | Hsinchu | Digital United Inc.
 124.93.2.76/32 # China | Liaoning Sheng | CHINA UNICOM China169 Backbone
 124.122.58.76/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
@@ -714,6 +743,8 @@
 125.23.38.102/32 # India | Delhi | Bharti Airtel Limited
 125.34.220.158/32 # China | Beijing | China Unicom Beijing Province Network
 125.108.172.143/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
+125.108.185.160/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
+125.109.59.44/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 125.116.83.70/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 125.130.165.85/32 # South Korea | Gyeonggi-do | Korea Telecom
 125.228.34.134/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
@@ -725,13 +756,11 @@
 130.49.35.21/32 # United States | Washington | ROUTE 95 LLC
 130.49.35.211/32 # United States | Washington | ROUTE 95 LLC
 130.49.44.6/32 # United States | Washington | ROUTE 95 LLC
-130.49.44.50/32 # United States | Washington | ROUTE 95 LLC
 130.49.52.139/32 # United States | Washington | ROUTE 95 LLC
 130.49.52.189/32 # United States | Washington | ROUTE 95 LLC
 130.49.52.210/32 # United States | Washington | ROUTE 95 LLC
 130.49.61.115/32 # United States | Washington | ROUTE 95 LLC
 130.49.61.129/32 # United States | Washington | ROUTE 95 LLC
-130.49.61.179/32 # United States | Washington | ROUTE 95 LLC
 130.49.85.62/32 # United States | Washington | ROUTE 95 LLC
 130.49.85.202/32 # United States | Washington | ROUTE 95 LLC
 130.49.94.43/32 # United States | Washington | ROUTE 95 LLC
@@ -761,6 +790,7 @@
 135.106.107.131/32 # United States | District of Columbia | ROUTE 95 LLC
 135.106.107.202/32 # United States | District of Columbia | ROUTE 95 LLC
 135.136.36.62/32 # United States | Florida | M247 Europe SRL
+135.136.36.90/32 # United States | Florida | M247 Europe SRL
 135.136.36.94/32 # United States | Florida | M247 Europe SRL
 135.136.54.110/32 # United States | Illinois | M247 Europe SRL
 135.136.54.169/32 # United States | Illinois | M247 Europe SRL
@@ -909,6 +939,7 @@
 151.41.53.89/32 # Italy | Toscana | WIND TRE S.P.A.
 151.41.99.85/32 # Italy | Toscana | WIND TRE S.P.A.
 151.58.141.224/32 # Italy | Sicilia | WIND TRE S.P.A.
+151.83.46.131/32 # Italy | Toscana | WIND TRE S.P.A.
 151.84.168.221/32 # Italy | Trentino-Alto Adige | WIND TRE S.P.A.
 152.42.7.15/32 # United States | Tennessee | Meriwether Lewis Electric Coop...
 152.234.160.6/32 # United States | California | Clouvider Limited
@@ -935,7 +966,6 @@
 153.80.19.14/32 # United States | Florida | ROUTE 95 LLC
 153.80.19.246/32 # United States | Florida | ROUTE 95 LLC
 153.80.44.210/32 # United States | Florida | ROUTE 95 LLC
-153.80.84.156/32 # United States | Florida | ROUTE 95 LLC
 153.80.84.161/32 # United States | Florida | ROUTE 95 LLC
 153.80.97.45/32 # United States | Florida | ROUTE 95 LLC
 153.80.108.109/32 # United States | Florida | ROUTE 95 LLC
@@ -974,7 +1004,6 @@
 154.195.159.89/32 # Germany | Bavaria | Clouvider Limited
 154.196.60.4/32 # Germany | Nordrhein-Westfalen | Clouvider Limited
 154.196.80.135/32 # Germany | Hessen | Clouvider Limited
-154.219.66.40/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 154.219.68.18/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 154.219.69.93/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 154.219.69.216/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
@@ -1034,12 +1063,10 @@
 156.233.100.217/32 # United States | New York | Clouvider Limited
 156.233.103.197/32 # United States | New York | Clouvider Limited
 156.233.103.198/32 # United States | New York | Clouvider Limited
-156.233.104.16/32 # United States | New York | Clouvider Limited
 156.233.104.31/32 # United States | New York | Clouvider Limited
 156.233.105.57/32 # United States | New York | Clouvider Limited
 156.233.105.251/32 # United States | New York | Clouvider Limited
 156.243.255.9/32 # United States | District of Columbia | IT HOSTLINE LTD
-156.248.6.33/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 156.248.7.170/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 156.249.102.196/32 # United States | District of Columbia | Ivanov Vitaliy Serg...
 157.22.1.25/32 # Canada | British Columbia | IT HOSTLINE LTD
@@ -1092,6 +1119,7 @@
 170.168.250.96/32 # United States | District of Columbia | ROUTE 95 LLC
 170.205.31.28/32 # United States | California | Advin Services LLC
 171.8.85.117/32 # China | Henan Sheng | No.31,Jin-rong Street
+171.83.114.171/32 # China | Hubei Sheng | China Telecom
 171.96.231.125/32 # Thailand | Bangkok | TRUE INTERNET CORPORATION CO. LTD.
 171.100.135.215/32 # Thailand | Changwat Phitsanulok | TRUE INTERNET CORPORATIO...
 171.117.27.175/32 # China | Shanxi Sheng | CHINA UNICOM China169 Backbone
@@ -1103,14 +1131,17 @@
 172.86.89.51/32 # United States | Texas | Routerhosting LLC
 172.118.255.113/32 # United States | California | Charter Communications LLC
 173.183.18.90/32 # Canada | British Columbia | TELUS Communications Inc.
+173.249.252.64/32 # United States | Illinois | tzulo, inc.
 173.249.252.125/32 # United States | Illinois | tzulo, inc.
 173.249.252.177/32 # United States | Illinois | tzulo, inc.
 173.249.252.220/32 # United States | Illinois | tzulo, inc.
 173.249.253.51/32 # United States | Illinois | tzulo, inc.
 173.249.253.62/32 # United States | Illinois | tzulo, inc.
+173.249.254.164/32 # United States | Illinois | tzulo, inc.
 173.249.254.205/32 # United States | Illinois | tzulo, inc.
 173.249.255.60/32 # United States | Illinois | tzulo, inc.
 173.249.255.70/32 # United States | Illinois | tzulo, inc.
+173.249.255.174/32 # United States | Illinois | tzulo, inc.
 174.165.38.200/32 # United States | Washington | Comcast Cable Communications,...
 175.100.70.125/32 # Cambodia | Phnom Penh | VIETTEL CAMBODIA PTE., LTD
 175.136.236.57/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
@@ -1185,6 +1216,7 @@
 178.16.55.234/32 # United States | New York | Omegatech LTD
 178.26.49.164/32 # Germany | Saarland | Vodafone GmbH
 178.27.120.228/32 # Germany | Bavaria | Vodafone GmbH
+178.78.87.237/32 # United Kingdom | England | KCOM Group Limited
 178.105.245.83/32 # Germany | Saxony | Hetzner Online GmbH
 178.128.108.89/32 # Singapore | South West | DigitalOcean, LLC
 178.134.222.70/32 # Georgia | K'alak'i T'bilisi | JSC Silknet
@@ -1213,6 +1245,7 @@
 180.101.233.179/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 180.106.111.200/32 # China | Jiangsu Sheng | China Telecom
 180.107.57.223/32 # China | Jiangsu Sheng | China Telecom
+180.114.250.87/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 180.159.93.208/32 # China | Shanghai | China Telecom Group
 180.165.4.30/32 # China | Shanghai | China Telecom Group
 180.165.38.114/32 # China | Shanghai | China Telecom Group
@@ -1235,7 +1268,9 @@
 183.236.29.245/32 # China | Guangdong Sheng | China Mobile Communications Grou...
 183.247.167.212/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
 184.82.142.133/32 # Thailand | Changwat Chon Buri | Advanced Wireless Network ...
+184.155.23.139/32 # United States | Idaho | CABLE ONE, INC.
 185.11.61.149/32 # Hong Kong | Hong Kong | Chang Way Technologies Co. Limited
+185.26.177.53/32 # Bosnia and Herzegovina | Federation of Bosnia and Herzegov...
 185.28.119.26/32 # United States | California | BlueVPS OU
 185.39.17.81/32 # United States | Washington | ROUTE 95 LLC
 185.39.17.196/32 # United States | Washington | ROUTE 95 LLC
@@ -1258,6 +1293,7 @@
 185.135.86.149/32 # Latvia | Vidzeme | Melbikomas Uab
 185.136.15.22/32 # Netherlands | Provincie Noord-Holland | AO ALMAZ
 185.136.15.52/32 # Netherlands | Provincie Noord-Holland | AO ALMAZ
+185.156.46.132/32 # United States | District of Columbia | Datacamp Limited
 185.156.46.135/32 # United States | District of Columbia | Datacamp Limited
 185.156.46.155/32 # United States | District of Columbia | Datacamp Limited
 185.156.46.165/32 # United States | District of Columbia | Datacamp Limited
@@ -1408,6 +1444,7 @@
 189.85.161.90/32 # Brazil | Santa Catarina | Empresa Catarinense de Tecnologi...
 189.130.31.126/32 # Mexico | Ciudad de Mexico | Uninet S.A. de C.V.
 189.152.219.111/32 # Mexico | Estado de Nuevo Leon | Uninet S.A. de C.V.
+189.159.58.203/32 # Mexico | Estado de Nuevo Leon | Uninet S.A. de C.V.
 189.175.38.41/32 # Mexico | Estado de Nuevo Leon | Uninet S.A. de C.V.
 190.20.206.196/32 # Chile | Region Metropolitana | TELEFÓNICA CHILE S.A.
 192.109.138.65/32 # Netherlands | Limburg | Colocatel Inc.
@@ -1427,6 +1464,7 @@
 193.36.231.182/32 # United States | Alabama | Clouvider Limited
 193.36.231.205/32 # United States | Alabama | Clouvider Limited
 193.37.254.199/32 # United States | Arizona | M247 Europe SRL
+193.37.254.208/32 # United States | Arizona | M247 Europe SRL
 193.37.254.222/32 # United States | Arizona | M247 Europe SRL
 193.37.254.227/32 # United States | Arizona | M247 Europe SRL
 193.47.32.113/32 # United States | District of Columbia | Clouvider Limited
@@ -1440,7 +1478,6 @@
 193.160.217.214/32 # United States | Illinois | Clouvider Limited
 193.160.218.119/32 # United States | Montana | Clouvider Limited
 193.176.21.48/32 # United States | Washington | ROUTE 95 LLC
-193.176.21.130/32 # United States | Washington | ROUTE 95 LLC
 193.176.21.199/32 # United States | Washington | ROUTE 95 LLC
 193.176.23.34/32 # United States | Washington | ROUTE 95 LLC
 193.176.23.74/32 # United States | Washington | ROUTE 95 LLC
@@ -1607,6 +1644,7 @@
 213.199.44.10/32 # France | Grand Est | Contabo GmbH
 213.209.159.55/32 # Germany | Bavaria | Feo Prest SRL
 216.9.224.26/32 # United States | New York | Fiba Cloud Operation Company, LLC
+216.165.211.231/32 # Canada | Ontario | CIK Telecom INC
 216.252.238.18/32 # Netherlands | Provincie Noord-Holland | Psychz Networks
 216.252.238.64/32 # Netherlands | Provincie Noord-Holland | Psychz Networks
 216.252.238.104/32 # Netherlands | Provincie Noord-Holland | Psychz Networks
@@ -1621,6 +1659,7 @@
 217.160.248.17/32 # Spain | Madrid | IONOS SE
 217.211.107.207/32 # Sweden | Stockholm County | Telia Company AB
 217.216.86.20/32 # United States | New Jersey | Contabo Inc.
+217.244.65.87/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.244.75.181/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.247.84.71/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.253.240.52/32 # Germany | Bavaria | Deutsche Telekom AG
@@ -1660,9 +1699,11 @@
 221.215.141.74/32 # China | Shandong Sheng | CHINA UNICOM China169 Backbone
 221.226.219.138/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 221.232.102.182/32 # China | Hubei Sheng | China Telecom
+222.69.226.36/32 # China | Shanghai | China Telecom Group
 222.89.131.222/32 # China | Henan Sheng | No.31,Jin-rong Street
 222.112.13.214/32 # South Korea | Seoul | Korea Telecom
 222.114.198.220/32 # South Korea | Chungcheongnam-do | Korea Telecom
+222.128.18.86/32 # China | Beijing | China Unicom Beijing Province Network
 222.169.223.14/32 # China | Jilin Sheng | No.31,Jin-rong Street
 222.188.111.250/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 222.216.40.115/32 # China | Guangxi Zhuangzu Zizhiqu | No.31,Jin-rong Street
@@ -1673,4 +1714,5 @@
 223.70.240.42/32 # China | Beijing | China Mobile Communications Corporation
 223.108.237.178/32 # China | Jiangsu Sheng | China Mobile Communications Corpor...
 223.122.177.253/32 # Hong Kong | Hong Kong | China Mobile Hong Kong Company Lim...
+223.181.41.156/32 # India | Rajasthan | Bharti Airtel Limited
 223.181.46.36/32 # India | Rajasthan | Bharti Airtel Limited
