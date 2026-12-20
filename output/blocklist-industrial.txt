@@ -3,8 +3,8 @@
 23.234.98.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.99.0/24 # United States | District of Columbia | tzulo, inc.
 23.234.104.0/24 # United States | Texas | tzulo, inc.
+23.234.105.0/24 # United States | Texas | tzulo, inc.
 23.234.107.0/24 # United States | Texas | tzulo, inc.
-37.19.221.0/24 # United States | Texas | Datacamp Limited
 41.89.183.0/24 # Kenya | Uasin Gishu | Kenya Education Network
 81.9.131.0/24 # Spain | Euskal Autonomia Erkidegoa | Euskaltel S.A.
 89.45.4.0/24 # United States | California | M247 Europe SRL
@@ -49,6 +49,7 @@
 5.183.129.156/32 # Canada | Newfoundland and Labrador | ROUTE 95 LLC
 5.183.129.163/32 # Canada | Newfoundland and Labrador | ROUTE 95 LLC
 5.183.129.165/32 # Canada | Newfoundland and Labrador | ROUTE 95 LLC
+5.187.130.60/32 # Hungary | Fejer megye | Magyar Telekom Plc.
 5.189.132.30/32 # France | Grand Est | Contabo GmbH
 5.189.169.31/32 # France | Grand Est | Contabo GmbH
 5.253.59.222/32 # Netherlands | Provincie Noord-Holland | GLOBAL CONNECTIVIT...
@@ -70,8 +71,10 @@
 20.216.15.150/32 # United Arab Emirates | Dubai | Microsoft Corporation
 23.27.143.20/32 # United States | New York | Evoxt Sdn. Bhd.
 23.144.160.152/32 # United States | California | SB Professional Services
+23.144.160.216/32 # United States | California | SB Professional Services
 23.144.160.220/32 # United States | California | SB Professional Services
 23.144.160.223/32 # United States | California | SB Professional Services
+23.165.8.174/32 # United States | New York | Etherware Solutions LLC
 23.165.56.145/32 # United States | New York | Infocrest Systems LLC
 23.165.56.200/32 # United States | New York | Infocrest Systems LLC
 23.165.56.222/32 # United States | New York | Infocrest Systems LLC
@@ -85,7 +88,6 @@
 23.166.200.198/32 # United States | Oregon | Domain Privacy LLC
 23.166.200.244/32 # United States | Oregon | Domain Privacy LLC
 23.167.40.185/32 # United States | Colorado | Domain Privacy LLC
-23.167.40.246/32 # United States | Colorado | Domain Privacy LLC
 23.167.56.84/32 # United States | Oregon | Domain Privacy LLC
 23.167.56.103/32 # United States | Oregon | Domain Privacy LLC
 23.167.56.185/32 # United States | Oregon | Domain Privacy LLC
@@ -104,10 +106,6 @@
 23.234.75.120/32 # United States | California | tzulo, inc.
 23.234.83.205/32 # United States | Washington | tzulo, inc.
 23.234.94.250/32 # United States | California | tzulo, inc.
-23.234.105.84/32 # United States | Texas | tzulo, inc.
-23.234.105.169/32 # United States | Texas | tzulo, inc.
-23.234.105.219/32 # United States | Texas | tzulo, inc.
-23.234.105.225/32 # United States | Texas | tzulo, inc.
 23.234.106.44/32 # United States | Texas | tzulo, inc.
 23.234.106.54/32 # United States | Texas | tzulo, inc.
 23.234.106.63/32 # United States | Texas | tzulo, inc.
@@ -118,6 +116,7 @@
 24.134.155.169/32 # Germany | Bavaria | Vodafone GmbH
 27.12.223.157/32 # China | Chongqing Shi | CHINA UNICOM China169 Backbone
 27.33.157.142/32 # Australia | Western Australia | TPG Internet Pty Ltd
+27.33.219.220/32 # Australia | Western Australia | TPG Internet Pty Ltd
 27.54.59.180/32 # Singapore | Central Singapore | Starhub Ltd.
 27.115.71.94/32 # China | Shanghai | China Unicom Shanghai network
 27.142.194.252/32 # Japan | Osaka | JCOM Co., Ltd.
@@ -155,7 +154,9 @@
 36.228.111.22/32 # Taiwan | Hsinchu | Chunghwa Telecom Co., Ltd.
 36.233.70.212/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.233.71.215/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
+36.235.80.108/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.235.84.216/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
+36.235.84.228/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.239.1.178/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.13.88/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.41.245/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
@@ -163,7 +164,10 @@
 37.19.200.146/32 # United States | Texas | Datacamp Limited
 37.19.200.150/32 # United States | Texas | Datacamp Limited
 37.19.200.159/32 # United States | Texas | Datacamp Limited
-37.19.210.31/32 # United States | Colorado | Datacamp Limited
+37.19.221.142/32 # United States | Texas | Datacamp Limited
+37.19.221.152/32 # United States | Texas | Datacamp Limited
+37.19.221.158/32 # United States | Texas | Datacamp Limited
+37.19.221.171/32 # United States | Texas | Datacamp Limited
 37.120.247.228/32 # Romania | Bucharest | M247 Europe SRL
 37.135.248.254/32 # Spain | Balearic Islands | Orange Espagne SA
 37.140.255.129/32 # United States | Indiana | Clouvider Limited
@@ -229,10 +233,8 @@
 45.131.214.101/32 # Germany | Hessen | MHost LLC
 45.132.51.185/32 # Germany | Schleswig-Holstein | Clouvider Limited
 45.134.140.137/32 # United States | Georgia | Datacamp Limited
-45.134.140.141/32 # United States | Georgia | Datacamp Limited
 45.134.140.152/32 # United States | Georgia | Datacamp Limited
 45.134.142.203/32 # United States | Florida | Datacamp Limited
-45.134.142.204/32 # United States | Florida | Datacamp Limited
 45.134.142.212/32 # United States | Florida | Datacamp Limited
 45.135.132.81/32 # United States | Washington | Clouvider Limited
 45.136.68.101/32 # Canada | Ontario | Clouvider Limited
@@ -358,6 +360,7 @@
 60.186.164.220/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 60.205.148.180/32 # China | Beijing | Hangzhou Alibaba Advertising CO.,LTD.
 60.213.36.45/32 # China | Shandong Sheng | CHINA UNICOM China169 Backbone
+60.241.65.210/32 # Australia | Western Australia | TPG Internet Pty Ltd
 61.4.102.97/32 # Malaysia | Federal Territory of Kuala Lumpur | Gigabit Hos...
 61.68.146.95/32 # Australia | New South Wales | TPG Internet Pty Ltd
 61.69.251.199/32 # Australia | Western Australia | TPG Internet Pty Ltd
@@ -440,8 +443,6 @@
 79.57.72.202/32 # Italy | Lazio | Telecom Italia S.p.A.
 79.122.105.250/32 # Hungary | Jasz-Nagykun-Szolnok | Magyar Telekom Plc.
 79.127.217.36/32 # United States | California | Datacamp Limited
-79.127.217.56/32 # United States | California | Datacamp Limited
-79.127.217.59/32 # United States | California | Datacamp Limited
 79.127.222.202/32 # United States | Texas | Datacamp Limited
 79.127.222.210/32 # United States | Texas | Datacamp Limited
 79.127.222.217/32 # United States | Texas | Datacamp Limited
@@ -456,6 +457,7 @@
 79.167.124.49/32 # Greece | Attica | Vodafone-panafon Hellenic Telecommunicat...
 79.201.135.86/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.201.136.61/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
+79.201.141.170/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.210.55.252/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.231.195.48/32 # Germany | Bavaria | Deutsche Telekom AG
 79.231.203.65/32 # Germany | Bavaria | Deutsche Telekom AG
@@ -478,6 +480,7 @@
 80.153.158.223/32 # Germany | Lower Saxony | Deutsche Telekom AG
 80.234.105.90/32 # Russian Federation | Samara Oblast | PJSC Rostelecom
 81.9.130.165/32 # Spain | Cantabria | Euskaltel S.A.
+81.9.132.7/32 # Spain | Euskal Autonomia Erkidegoa | Euskaltel S.A.
 81.28.86.49/32 # Netherlands | Provincie Flevoland | Enreach Netherlands B.V.
 81.111.138.6/32 # United Kingdom | England | Virgin Media Limited
 81.177.215.15/32 # Türkiye | Istanbul | GLOBAL CONNECTIVITY SOLUTIONS LLP
@@ -503,6 +506,7 @@
 83.184.238.197/32 # Sweden | Uppsala lan [SE-03] | Tele2 Sverige AB
 83.233.231.186/32 # Sweden | Varmland County | Bredband2 AB
 84.78.201.165/32 # Spain | Catalunya | Orange Espagne SA
+84.142.37.19/32 # Germany | Bavaria | Deutsche Telekom AG
 84.143.80.35/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 84.143.93.119/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 84.145.223.240/32 # Germany | Lower Saxony | Deutsche Telekom AG
@@ -551,6 +555,7 @@
 87.179.120.252/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.124.153/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.125.55/32 # Germany | Saxony | Deutsche Telekom AG
+87.249.134.29/32 # United States | Illinois | Datacamp Limited
 87.249.134.34/32 # United States | Illinois | Datacamp Limited
 87.249.141.43/32 # Czechia | Kralovehradecky kraj | TTNET s.r.o.
 88.3.175.76/32 # Spain | Comunidad de Madrid | TELEFONICA DE ESPANA S.A.U.
@@ -729,6 +734,7 @@
 113.173.63.172/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.173.192.118/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.173.197.172/32 # Vietnam | Ho Chi Minh City | VNPT Corp
+113.173.234.155/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.203.154.36/32 # Spain | Comunitat Valenciana | Orange Espagne SA
 114.27.67.85/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
 114.27.96.250/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
@@ -750,6 +756,7 @@
 115.131.159.207/32 # Australia | Western Australia | TPG Internet Pty Ltd
 115.135.137.29/32 # Malaysia | Sarawak | TM TECHNOLOGY SERVICES SDN BHD
 115.135.137.82/32 # Malaysia | Sarawak | TM TECHNOLOGY SERVICES SDN BHD
+115.135.224.86/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 115.171.54.140/32 # China | Beijing | China Networks Inter-Exchange
 115.171.55.111/32 # China | Beijing | China Networks Inter-Exchange
 115.171.55.161/32 # China | Beijing | China Networks Inter-Exchange
@@ -924,9 +931,8 @@
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
 138.130.44.210/32 # Australia | Victoria | Telstra Limited
 138.130.50.165/32 # Australia | Victoria | Telstra Limited
+138.199.43.70/32 # United States | Washington | Datacamp Limited
 138.199.43.76/32 # United States | Washington | Datacamp Limited
-138.199.43.84/32 # United States | Washington | Datacamp Limited
-138.199.43.102/32 # United States | Washington | Datacamp Limited
 138.249.112.39/32 # United States | Florida | Clouvider Limited
 138.249.131.44/32 # United States | District of Columbia | Clouvider Limited
 138.249.132.30/32 # Canada | Ontario | Clouvider Limited
@@ -1034,6 +1040,7 @@
 142.249.242.190/32 # United States | Oklahoma | Byte Node LLC
 143.198.7.94/32 # United States | New Jersey | DigitalOcean, LLC
 143.198.19.135/32 # United States | New Jersey | Digitalocean, LLC
+143.244.47.67/32 # United States | New York | Datacamp Limited
 143.244.47.75/32 # United States | New York | Datacamp Limited
 144.31.53.78/32 # Finland | Mainland Finland | Vpspay Networks LTD
 144.31.221.179/32 # Germany | Hesse | Kyonix Networks Limited
@@ -1361,6 +1368,8 @@
 180.107.57.223/32 # China | Jiangsu Sheng | China Telecom
 180.114.250.87/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 180.117.164.9/32 # China | Jiangsu Sheng | China Telecom
+180.154.13.240/32 # China | Shanghai | China Telecom Group
+180.159.93.86/32 # China | Shanghai | China Telecom Group
 180.159.93.208/32 # China | Shanghai | China Telecom Group
 180.165.4.30/32 # China | Shanghai | China Telecom Group
 180.165.38.114/32 # China | Shanghai | China Telecom Group
@@ -1369,6 +1378,7 @@
 180.183.107.97/32 # Thailand | Bangkok | Advanced Wireless Network Company Lim...
 180.190.85.235/32 # Philippines | National Capital Region | Globe Telecom GMCR...
 180.213.174.166/32 # China | Tianjin Shi | ASN for TIANJIN Provincial Net of CT
+181.86.166.53/32 # Argentina | Buenos Aires | Telecom Argentina S.A.
 182.19.226.6/32 # Singapore | Central Singapore | Starhub Ltd.
 182.31.154.178/32 # South Korea | Gyeongsangnam-do | Seokyung Cable Television...
 182.53.142.133/32 # Thailand | Bangkok | TOT Public Company Limited
@@ -1387,6 +1397,7 @@
 183.179.136.244/32 # Hong Kong | Hong Kong | Hong Kong Broadband Network Limited
 183.236.29.245/32 # China | Guangdong Sheng | China Mobile Communications Grou...
 183.247.167.212/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
+184.23.235.2/32 # United States | California | Sonic Telecom LLC
 184.82.142.133/32 # Thailand | Changwat Chon Buri | Advanced Wireless Network ...
 184.155.23.139/32 # United States | Idaho | CABLE ONE, INC.
 185.11.61.149/32 # Hong Kong | Hong Kong | Chang Way Technologies Co. Limited
@@ -1415,11 +1426,11 @@
 185.156.46.132/32 # United States | District of Columbia | Datacamp Limited
 185.156.46.135/32 # United States | District of Columbia | Datacamp Limited
 185.156.46.159/32 # United States | District of Columbia | Datacamp Limited
-185.156.46.165/32 # United States | District of Columbia | Datacamp Limited
 185.198.234.10/32 # Netherlands | North Holland | Royalehosting BV
 185.202.107.143/32 # United States | Nevada | ROUTE 95 LLC
 185.202.107.223/32 # United States | Nevada | ROUTE 95 LLC
 185.205.172.58/32 # United Kingdom | England | Telcom Networks Limited
+185.213.193.93/32 # United States | District of Columbia | Zenlayer Inc
 185.228.83.139/32 # Netherlands | Provincie Noord-Holland | Access2IT Access2....
 185.244.161.62/32 # United States | Texas | Clouvider Limited
 186.226.51.5/32 # Brazil | Parana | LINE TELECOM LTDA
@@ -1805,6 +1816,7 @@
 217.247.95.62/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.249.185.4/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.249.188.159/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
+217.251.132.238/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.253.240.52/32 # Germany | Bavaria | Deutsche Telekom AG
 218.4.176.250/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 218.16.61.192/32 # China | Guangdong Sheng | No.31,Jin-rong Street
