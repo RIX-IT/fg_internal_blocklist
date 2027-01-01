@@ -4,6 +4,7 @@
 23.165.232.0/24 # United States | Oklahoma | Domain Privacy LLC
 23.166.8.0/24 # United States | Oklahoma | Domain Privacy LLC
 23.166.200.0/24 # United States | Oregon | Domain Privacy LLC
+23.167.40.0/24 # United States | Colorado | Domain Privacy LLC
 23.167.56.0/24 # United States | Oregon | Domain Privacy LLC
 23.234.73.0/24 # United States | California | tzulo inc
 23.234.74.0/24 # United States | California | tzulo inc
@@ -17,7 +18,6 @@
 23.234.121.0/24 # Canada | Quebec | tzulo, inc.
 23.234.122.0/24 # Canada | Quebec | tzulo, inc.
 41.89.183.0/24 # Kenya | Uasin Gishu | Kenya Education Network
-45.134.142.0/24 # United States | Florida | Datacamp Limited
 45.136.184.0/24 # Poland | Masovian Voivodeship | Owl Limited
 66.234.159.0/24 # United States | Illinois | M247 Europe SRL
 77.91.71.0/24 # Netherlands | Provincie Noord-Holland | Alferov Aleksey Al...
@@ -30,7 +30,6 @@
 106.37.149.0/24 # China | Beijing | China Networks Inter-Exchange
 110.235.219.0/24 # India | Rajasthan | Excitel Broadband Private Limited
 115.171.52.0/24 # China | Beijing | China Networks Inter-Exchange
-115.171.53.0/24 # China | Beijing | China Networks Inter-Exchange
 115.171.54.0/24 # China | Beijing | China Networks Inter-Exchange
 115.171.55.0/24 # China | Beijing | China Networks Inter-Exchange
 118.99.79.0/24 # Indonesia | Java | BIZNET NETWORKS
@@ -82,7 +81,6 @@
 193.32.127.0/24 # Switzerland | Kanton Zurich | 31173 Services AB
 194.36.27.0/24 # Netherlands | Provincie Noord-Holland | Owl Limited
 194.127.165.0/24 # United Kingdom | England | Owl Limited
-1.4.172.74/32 # Thailand | Krung Thep Maha Nakhon | TOT Public Company Lim...
 1.34.28.195/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 1.52.9.124/32 # Vietnam | Tinh Ninh Binh | FPT Telecom Company
 1.53.29.155/32 # Vietnam | Hanoi | FPT Telecom Company
@@ -95,8 +93,8 @@
 1.55.62.188/32 # Vietnam | Hanoi | FPT Telecom Company
 1.55.123.118/32 # Vietnam | Hanoi | FPT Telecom Company
 1.55.158.217/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
-1.55.159.235/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
 1.55.163.46/32 # Vietnam | Hanoi | FPT Telecom Company
+1.64.74.224/32 # Hong Kong | Hong Kong | PCCW IMS Limited
 1.161.81.98/32 # Taiwan | New Taipei | Chunghwa Telecom Co., Ltd.
 1.161.102.4/32 # Taiwan | New Taipei | Chunghwa Telecom Co., Ltd.
 1.164.105.241/32 # Taiwan | Hsinchu | Chunghwa Telecom Co., Ltd.
@@ -110,7 +108,6 @@
 2.59.49.72/32 # United States | Kentucky | IT HOSTLINE LTD
 2.136.198.104/32 # Spain | Comunidad de Madrid | TELEFONICA DE ESPANA S.A.U.
 2.137.99.19/32 # Spain | Canary Islands | TELEFONICA DE ESPANA S.A.U.
-2.137.110.144/32 # Spain | Canary Islands | TELEFONICA DE ESPANA S.A.U.
 5.1.46.23/32 # United States | New York | Clouvider Limited
 5.8.18.80/32 # Russian Federation | Saint Petersburg | Petersburg Interne...
 5.11.32.254/32 # Italy | Lombardia | Planetel SPA
@@ -120,7 +117,6 @@
 5.57.210.98/32 # United States | Louisiana | Clouvider Limited
 5.83.144.60/32 # United States | Utah | GorillaServers, Inc.
 5.181.122.203/32 # Germany | Hessen | Peer Kohlstetter trading as Hessenkom G...
-5.183.129.165/32 # Canada | Newfoundland and Labrador | ROUTE 95 LLC
 5.187.130.60/32 # Hungary | Fejer megye | Magyar Telekom Plc.
 5.189.132.30/32 # France | Grand Est | Contabo GmbH
 5.189.169.31/32 # France | Grand Est | Contabo GmbH
@@ -153,17 +149,15 @@
 20.216.6.45/32 # United Arab Emirates | Dubai | Microsoft Corporation
 20.216.15.150/32 # United Arab Emirates | Dubai | Microsoft Corporation
 23.27.143.20/32 # United States | New York | Evoxt Sdn. Bhd.
-23.167.40.91/32 # United States | Colorado | Domain Privacy LLC
-23.167.40.102/32 # United States | Colorado | Domain Privacy LLC
-23.167.40.153/32 # United States | Colorado | Domain Privacy LLC
-23.167.40.240/32 # United States | Colorado | Domain Privacy LLC
 23.227.196.107/32 # United States | Illinois | Hivelocity, Inc.
 23.234.72.181/32 # United States | California | tzulo inc
 23.234.72.193/32 # United States | California | tzulo inc
 23.234.77.32/32 # United States | North Carolina | tzulo inc
+23.234.80.111/32 # United States | Washington | tzulo inc
+23.234.90.22/32 # United States | Arizona | tzulo inc
+23.234.92.34/32 # United States | California | tzulo inc
 23.234.98.177/32 # United States | District of Columbia | tzulo inc
 23.234.98.249/32 # United States | District of Columbia | tzulo inc
-23.234.100.58/32 # United States | New York | tzulo inc
 23.234.103.107/32 # United States | New York | tzulo inc
 23.234.119.100/32 # United States | Missouri | tzulo inc
 24.134.155.169/32 # Germany | Bavaria | Vodafone GmbH
@@ -191,17 +185,13 @@
 31.94.14.135/32 # United Kingdom | England | British Telecommunications Limited
 31.164.120.174/32 # Switzerland | Kanton Zurich | Sunrise GmbH
 31.165.158.17/32 # Switzerland | Kanton St. Gallen | Sunrise GmbH
-31.176.163.231/32 # Bosnia and Herzegovina | Federation of Bosnia and Herzegov...
 31.176.171.24/32 # Bosnia and Herzegovina | Federation of Bosnia and Herzegov...
-31.210.227.17/32 # Spain | Aragon | Embou Nuevas Tecnologias SL
 31.220.109.219/32 # United States | Arizona | Hostinger International Limited
 31.222.242.112/32 # United States | New Hampshire | ROUTE 95 LLC
 31.222.245.44/32 # United States | South Carolina | Clouvider Limited
 31.222.245.226/32 # United States | South Carolina | Clouvider Limited
 31.222.247.35/32 # United States | Wisconsin | Clouvider Limited
-31.222.249.202/32 # United States | New York | ROUTE 95 LLC
 35.200.237.19/32 # India | Maharashtra | Google LLC
-36.20.109.5/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 36.24.76.82/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
 36.27.143.70/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
 36.72.3.198/32 # Indonesia | Java | Telekomunikasi Indonesia PT
@@ -215,14 +205,12 @@
 36.228.107.249/32 # Taiwan | Hsinchu | Chunghwa Telecom Co., Ltd.
 36.228.111.22/32 # Taiwan | Hsinchu | Chunghwa Telecom Co., Ltd.
 36.233.70.212/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
-36.233.71.215/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.233.76.89/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.235.80.108/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.235.84.216/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.235.84.228/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 36.236.196.54/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
 36.236.205.20/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
-36.239.1.178/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.5.249/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.13.88/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
 36.239.20.159/32 # Taiwan | Chiayi | Chunghwa Telecom Co., Ltd.
@@ -234,7 +222,6 @@
 37.3.91.230/32 # Sweden | Stockholm County | Tele2 Sverige AB
 37.6.222.54/32 # Greece | Attica | Nova Telecommunications & Media Single M...
 37.19.200.150/32 # United States | Texas | Datacamp Limited
-37.19.200.166/32 # United States | Texas | Datacamp Limited
 37.19.210.3/32 # United States | Colorado | Datacamp Limited
 37.19.210.10/32 # United States | Colorado | Datacamp Limited
 37.120.247.228/32 # Romania | Bucharest | M247 Europe SRL
@@ -265,9 +252,7 @@
 42.112.66.147/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
 42.113.200.109/32 # Vietnam | Tinh Dong Nai | FPT Telecom Company
 42.114.97.87/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
-42.115.18.112/32 # Vietnam | Thanh Pho Da Nang | FPT Telecom Company
 42.115.18.238/32 # Vietnam | Thanh Pho Da Nang | FPT Telecom Company
-42.115.103.106/32 # Vietnam | Hanoi | FPT Telecom Company
 42.115.110.93/32 # Vietnam | Hanoi | FPT Telecom Company
 42.115.174.18/32 # Vietnam | Tinh Thai Nguyen | FPT Telecom Company
 42.117.212.90/32 # Vietnam | Ho Chi Minh City | FPT Telecom Company
@@ -288,7 +273,6 @@
 43.157.118.169/32 # Germany | Hesse | Shenzhen Tencent Computer Systems Compan...
 43.250.62.61/32 # Hong Kong | Hong Kong | HKBN Enterprise Solutions HK Limited
 44.252.85.168/32 # United States | California | Amazon.com, Inc.
-45.15.74.87/32 # Canada | Ontario | Clouvider Limited
 45.45.93.15/32 # Canada | Quebec | Videotron Ltee
 45.61.134.36/32 # United States | Nevada | RouterHosting LLC
 45.61.136.94/32 # United States | California | Bl Networks
@@ -298,7 +282,6 @@
 45.66.219.125/32 # United Kingdom | England | Owl Limited
 45.66.249.28/32 # United States | California | Bluevps Ou
 45.76.9.248/32 # United States | New Jersey | The Constant Company, LLC
-45.81.139.9/32 # United States | District of Columbia | IT HOSTLINE LTD
 45.81.139.25/32 # United States | District of Columbia | IT HOSTLINE LTD
 45.86.162.157/32 # Netherlands | Provincie Noord-Holland | CrownCloud GWY IT ...
 45.86.162.228/32 # Netherlands | Provincie Noord-Holland | CrownCloud GWY IT ...
@@ -307,7 +290,6 @@
 45.87.124.232/32 # United States | California | Clouvider Limited
 45.87.125.88/32 # United States | California | Clouvider Limited
 45.87.125.167/32 # United States | California | Clouvider Limited
-45.87.127.6/32 # United States | California | Clouvider Limited
 45.95.186.232/32 # United States | New York | HostPapa
 45.119.157.9/32 # Singapore | Central Singapore | MYREPUBLIC LIMITED
 45.128.124.163/32 # United States | California | Clouvider Limited
@@ -318,8 +300,11 @@
 45.134.140.140/32 # United States | Georgia | Datacamp Limited
 45.134.140.141/32 # United States | Georgia | Datacamp Limited
 45.134.140.151/32 # United States | Georgia | Datacamp Limited
+45.134.142.201/32 # United States | Florida | Datacamp Limited
+45.134.142.203/32 # United States | Florida | Datacamp Limited
+45.134.142.212/32 # United States | Florida | Datacamp Limited
+45.134.142.230/32 # United States | Florida | Datacamp Limited
 45.135.132.84/32 # United States | Washington | Clouvider Limited
-45.136.68.126/32 # Canada | Ontario | Clouvider Limited
 45.137.99.121/32 # Romania | Hunedoara | Internet Magnate pty LTD
 45.138.16.64/32 # Poland | Masovian Voivodeship | 1 Services GmbH
 45.138.144.44/32 # United States | New Hampshire | IT HOSTLINE LTD
@@ -334,25 +319,20 @@
 45.142.74.138/32 # United States | Florida | IT HOSTLINE LTD
 45.142.74.206/32 # United States | Florida | IT HOSTLINE LTD
 45.142.214.120/32 # United States | California | Clouvider Limited
-45.142.214.165/32 # United States | California | Clouvider Limited
 45.145.169.38/32 # United States | District of Columbia | IT HOSTLINE LTD
 45.146.25.178/32 # United States | Nevada | IT HOSTLINE LTD
 45.146.26.220/32 # United States | Rhode Island | Clouvider Limited
-45.146.168.86/32 # United States | District of Columbia | IT HOSTLINE LTD
 45.146.168.146/32 # United States | Ohio | IT HOSTLINE LTD
 45.146.230.118/32 # United States | Maryland | IT HOSTLINE LTD
 45.147.0.62/32 # United States | Tennessee | IT HOSTLINE LTD
 45.147.244.81/32 # United States | California | Clouvider Limited
-45.147.245.183/32 # United States | Illinois | Clouvider Limited
 45.147.247.17/32 # United States | California | Clouvider Limited
 45.147.252.244/32 # United States | South Dakota | IT HOSTLINE LTD
 45.148.10.212/32 # Netherlands | North Holland | TECHOFF SRV LIMITED
 45.148.240.147/32 # United States | Minnesota | IT HOSTLINE LTD
-45.148.240.195/32 # United States | District of Columbia | IT HOSTLINE LTD
 45.149.80.88/32 # United States | New York | Clouvider Limited
 45.149.81.19/32 # United States | New York | Clouvider Limited
 45.149.81.79/32 # United States | New York | Clouvider Limited
-45.149.81.153/32 # United States | New York | Clouvider Limited
 45.149.82.67/32 # United States | California | Clouvider Limited
 45.151.91.187/32 # Seychelles | Mahe | Ip Vendetta Inc.
 45.152.215.45/32 # United States | Oregon | IT HOSTLINE LTD
@@ -366,7 +346,6 @@
 45.192.32.62/32 # United States | New York | Clouvider Limited
 45.192.32.230/32 # United States | New York | Clouvider Limited
 45.192.33.116/32 # United States | New York | Clouvider Limited
-45.192.33.207/32 # United States | New York | Clouvider Limited
 45.192.33.220/32 # United States | New York | Clouvider Limited
 45.192.34.43/32 # United States | New York | Clouvider Limited
 45.192.35.115/32 # United States | New York | Clouvider Limited
@@ -390,7 +369,6 @@
 45.192.47.39/32 # United States | New York | Clouvider Limited
 45.192.47.239/32 # United States | New York | Clouvider Limited
 45.192.59.186/32 # Canada | Ontario | Ivanov Vitaliy Sergeevich
-45.195.161.106/32 # Canada | Ontario | IT HOSTLINE LTD
 45.195.162.55/32 # United States | District of Columbia | XServer OU
 45.195.162.225/32 # United States | District of Columbia | XServer OU
 45.195.163.103/32 # United States | District of Columbia | XServer OU
@@ -454,7 +432,6 @@
 58.186.251.87/32 # Vietnam | Hanoi | FPT Telecom Company
 58.208.181.52/32 # China | Jiangsu Sheng | China Telecom
 58.212.118.228/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
-58.212.119.155/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 58.213.105.162/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
 58.214.152.226/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
 58.221.172.166/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
@@ -494,7 +471,6 @@
 61.173.64.50/32 # China | Shanghai | China Telecom Group
 61.177.43.218/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 61.177.137.46/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
-61.181.71.251/32 # China | Tianjin Shi | CHINA UNICOM China169 Backbone
 61.181.71.252/32 # China | Tianjin Shi | CHINA UNICOM China169 Backbone
 61.181.71.253/32 # China | Tianjin Shi | CHINA UNICOM China169 Backbone
 61.184.142.102/32 # China | Hubei Sheng | No.31,Jin-rong Street
@@ -506,8 +482,6 @@
 62.101.165.192/32 # Albania | Central Albania | Keminet SHPK
 62.101.165.228/32 # Albania | Central Albania | Keminet SHPK
 62.101.165.249/32 # Albania | Central Albania | Keminet SHPK
-62.106.69.39/32 # United States | New Jersey | Clouvider Limited
-62.106.69.77/32 # United States | New Jersey | Clouvider Limited
 62.133.62.80/32 # France | Ile-de-France | GLOBAL CONNECTIVITY SOLUTIONS LLP
 62.133.63.151/32 # Türkiye | Istanbul | GLOBAL CONNECTIVITY SOLUTIONS LLP
 62.246.102.107/32 # Germany | Hessen | ecotel communication ag
@@ -525,7 +499,6 @@
 67.180.190.250/32 # United States | California | Comcast Cable Communications,...
 67.217.57.240/32 # United States | New Jersey | Interserver, INC
 68.178.160.183/32 # Singapore | Central Singapore | GoDaddy.com, LLC
-68.235.46.73/32 # United States | Illinois | tzulo inc
 68.235.46.207/32 # United States | Illinois | tzulo inc
 69.67.173.30/32 # Romania | Bucharest | Bl Networks
 69.229.249.37/32 # United States | Texas | AT&T Enterprises, LLC
@@ -560,13 +533,11 @@
 77.26.6.74/32 # Spain | Galicia | R Cable y Telecable Telecomunicaciones, ...
 77.58.249.111/32 # Switzerland | Kanton Zurich | Sunrise GmbH
 77.62.132.133/32 # Netherlands | Provincie Utrecht | KPN B.V.
-77.72.84.28/32 # United States | District of Columbia | Clouvider Limited
 77.72.84.134/32 # United States | District of Columbia | Clouvider Limited
 77.83.2.136/32 # United States | Washington | IT HOSTLINE LTD
 77.83.2.147/32 # United States | Washington | IT HOSTLINE LTD
 77.83.4.80/32 # United States | California | Clouvider Limited
 77.83.5.29/32 # United States | New York | Clouvider Limited
-77.83.5.52/32 # United States | New York | Clouvider Limited
 77.83.5.201/32 # United States | New York | Clouvider Limited
 77.83.6.137/32 # United States | California | Clouvider Limited
 77.83.6.165/32 # United States | California | Clouvider Limited
@@ -574,7 +545,6 @@
 77.175.48.177/32 # Netherlands | Provincie Utrecht | KPN B.V.
 77.175.171.122/32 # Netherlands | Provincie Gelderland | KPN B.V.
 77.246.244.45/32 # United States | Indiana | Clouvider Limited
-77.246.244.100/32 # United States | Indiana | Clouvider Limited
 77.246.244.155/32 # United States | Indiana | Clouvider Limited
 78.44.238.10/32 # Czechia | Prague | Vodafone Czech Republic a.s.
 78.98.45.224/32 # Slovakia | Banska Bystrica | Slovak Telekom, a.s.
@@ -595,8 +565,6 @@
 79.107.83.5/32 # Greece | Attica | Nova Telecommunications & Media Single M...
 79.124.8.96/32 # Netherlands | Provincie Noord-Holland | ColocaTel Inc.
 79.127.217.59/32 # United States | California | Datacamp Limited
-79.127.222.198/32 # United States | Texas | Datacamp Limited
-79.127.222.213/32 # United States | Texas | Datacamp Limited
 79.133.56.90/32 # Germany | Hessen | Ultahost, Inc.
 79.141.161.139/32 # United States | Illinois | HZ Hosting Ltd
 79.148.152.130/32 # Spain | Castilla-La Mancha | TELEFONICA DE ESPANA S.A.U.
@@ -613,13 +581,12 @@
 79.201.135.86/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.201.135.100/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.201.135.237/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
+79.201.138.38/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.201.139.195/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.201.141.170/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 79.210.55.252/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
-79.231.195.48/32 # Germany | Bavaria | Deutsche Telekom AG
 79.242.83.167/32 # Germany | Brandenburg | Deutsche Telekom AG
 79.251.99.211/32 # Germany | Bavaria | Deutsche Telekom AG
-79.251.103.178/32 # Germany | Bavaria | Deutsche Telekom AG
 80.13.7.235/32 # France | Ile-de-France | Orange S.A.
 80.14.72.223/32 # France | Bourgogne-Franche-Comte | Orange S.A.
 80.14.119.1/32 # France | Ile-de-France | Orange S.A.
@@ -628,7 +595,6 @@
 80.66.197.88/32 # Germany | Nordrhein-Westfalen | Owl Limited
 80.66.197.131/32 # Germany | Nordrhein-Westfalen | Owl Limited
 80.68.148.195/32 # United States | District of Columbia | Clouvider Limited
-80.68.150.159/32 # United States | Pennsylvania | Clouvider Limited
 80.73.242.41/32 # United States | Georgia | Clouvider Limited
 80.73.242.109/32 # United States | Georgia | Clouvider Limited
 80.73.244.60/32 # United States | Mississippi | Clouvider Limited
@@ -637,7 +603,6 @@
 80.187.112.137/32 # Germany | Lower Saxony | Deutsche Telekom AG
 80.187.113.113/32 # Germany | Lower Saxony | Deutsche Telekom AG
 80.187.115.129/32 # Germany | Lower Saxony | Deutsche Telekom AG
-80.234.105.90/32 # Russian Federation | Samara Oblast | PJSC Rostelecom
 80.236.135.25/32 # Belgium | Flanders | Proximus NV
 81.9.133.44/32 # Spain | Euskal Autonomia Erkidegoa | Euskaltel S.A.
 81.9.133.65/32 # Spain | Euskal Autonomia Erkidegoa | Euskaltel S.A.
@@ -706,7 +671,6 @@
 85.89.187.23/32 # Poland | Wojewodztwo Lodzkie | Toya sp.z.o.o
 85.90.196.155/32 # Romania | Ilfov | GREEN FLOID LLC
 85.95.122.192/32 # United Kingdom | England | Wavenet Limited
-85.124.191.111/32 # Austria | Karnten | T-Mobile Austria GmbH
 85.137.53.71/32 # Netherlands | Provincie Noord-Holland | Sollutium Eu Sp Z....
 86.54.24.25/32 # Latvia | Vidzeme | Noyobzoda Faridduni Saidilhom
 86.58.113.135/32 # Slovenia | Maribor | Telemach Slovenija d.o.o.
@@ -720,6 +684,7 @@
 86.236.212.8/32 # France | Centre-Val de Loire | Orange S.A.
 86.248.211.112/32 # France | Auvergne-Rhone-Alpes | Orange S.A.
 86.254.24.158/32 # France | Nouvelle-Aquitaine | Orange S.A.
+87.2.36.249/32 # Italy | Lombardia | Telecom Italia S.p.A.
 87.3.79.54/32 # Italy | Veneto | Telecom Italia S.p.A.
 87.8.6.113/32 # Italy | Veneto | Telecom Italia S.p.A.
 87.15.33.225/32 # Italy | Veneto | Telecom Italia S.p.A.
@@ -728,7 +693,6 @@
 87.106.191.217/32 # Germany | Hesse | IONOS SE
 87.134.11.176/32 # Germany | Rheinland-Pfalz | Deutsche Telekom AG
 87.134.41.42/32 # Germany | Rheinland-Pfalz | Deutsche Telekom AG
-87.134.110.98/32 # Germany | Hessen | Deutsche Telekom AG
 87.135.43.195/32 # Germany | Hessen | Deutsche Telekom AG
 87.135.204.140/32 # Germany | Saxony-Anhalt | Deutsche Telekom AG
 87.135.245.192/32 # Germany | Hessen | Deutsche Telekom AG
@@ -736,18 +700,15 @@
 87.161.114.18/32 # Germany | Bavaria | Deutsche Telekom AG
 87.161.116.21/32 # Germany | Bavaria | Deutsche Telekom AG
 87.161.116.248/32 # Germany | Bavaria | Deutsche Telekom AG
-87.166.89.110/32 # Germany | Bavaria | Deutsche Telekom AG
-87.166.93.54/32 # Germany | Bavaria | Deutsche Telekom AG
 87.167.250.51/32 # Germany | Bavaria | Deutsche Telekom AG
 87.174.226.209/32 # Germany | Bavaria | Deutsche Telekom AG
 87.174.233.162/32 # Germany | Bavaria | Deutsche Telekom AG
-87.179.112.252/32 # Germany | Saxony | Deutsche Telekom AG
-87.179.120.252/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.124.153/32 # Germany | Saxony | Deutsche Telekom AG
 87.179.125.55/32 # Germany | Saxony | Deutsche Telekom AG
 87.247.141.65/32 # United States | Georgia | IT HOSTLINE LTD
-87.249.134.16/32 # United States | Illinois | Datacamp Limited
+87.249.134.20/32 # United States | Illinois | Datacamp Limited
 87.249.134.35/32 # United States | Illinois | Datacamp Limited
+87.249.134.38/32 # United States | Illinois | Datacamp Limited
 87.249.141.43/32 # Czechia | Kralovehradecky kraj | TTNET s.r.o.
 88.3.175.76/32 # Spain | Comunidad de Madrid | TELEFONICA DE ESPANA S.A.U.
 88.19.118.85/32 # Spain | Comunitat Valenciana | TELEFONICA DE ESPANA S.A.U.
@@ -757,13 +718,9 @@
 88.151.112.218/32 # United States | New York | Clouvider Limited
 88.151.112.231/32 # United States | New York | Clouvider Limited
 88.151.115.58/32 # United States | New York | Clouvider Limited
-88.151.115.105/32 # United States | New York | Clouvider Limited
-88.151.115.114/32 # United States | New York | Clouvider Limited
 88.161.108.100/32 # France | Hauts-de-France | Free SAS
 88.214.21.250/32 # Estonia | Harjumaa | Owl Limited
 88.214.49.71/32 # United States | Washington | ROUTE 95 LLC
-88.214.49.175/32 # United States | Washington | ROUTE 95 LLC
-88.214.49.195/32 # United States | Washington | ROUTE 95 LLC
 89.44.80.7/32 # United Arab Emirates | Dubai | HZ Hosting Ltd
 89.45.4.169/32 # United States | California | M247 Europe SRL
 89.45.4.194/32 # United States | California | M247 Europe SRL
@@ -772,7 +729,6 @@
 89.56.247.146/32 # Germany | Schleswig-Holstein | SWN Stadtwerke Neumuenster ...
 89.124.96.27/32 # Netherlands | North Holland | SERVERS TECH FZCO
 89.128.49.83/32 # Spain | Catalunya | Orange Espagne SA
-89.128.54.42/32 # Spain | Andalusia | Orange Espagne SA
 89.129.125.250/32 # Spain | Catalunya | Orange Espagne SA
 89.160.22.194/32 # Sweden | Skane County | Bredband2 AB
 89.195.5.18/32 # United States | California | Mongodb, Inc.
@@ -794,7 +750,6 @@
 91.37.58.81/32 # Germany | Lower Saxony | Deutsche Telekom AG
 91.37.60.99/32 # Germany | Lower Saxony | Deutsche Telekom AG
 91.37.62.220/32 # Germany | Lower Saxony | Deutsche Telekom AG
-91.44.133.34/32 # Germany | Bavaria | Deutsche Telekom AG
 91.44.138.70/32 # Germany | Bavaria | Deutsche Telekom AG
 91.44.141.1/32 # Germany | Bavaria | Deutsche Telekom AG
 91.61.57.99/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
@@ -822,7 +777,6 @@
 91.199.163.49/32 # Netherlands | Provincie Limburg | Alviva Holding Limited
 91.210.69.216/32 # Canada | British Columbia | Clouvider Limited
 91.220.81.252/32 # United States | District of Columbia | IT HOSTLINE LTD
-91.222.112.11/32 # Ukraine | Kyiv Oblast | Kyivstar PJSC
 91.226.113.205/32 # Slovakia | Nitra | Wisper s.r.o.
 91.228.49.92/32 # Russian Federation | Moscow Oblast | PJSC Rostelecom
 91.242.237.90/32 # United States | Pennsylvania | Clouvider Limited
@@ -842,7 +796,6 @@
 92.72.169.207/32 # Germany | Lower Saxony | Vodafone GmbH
 92.117.238.90/32 # Germany | Bavaria | 1&1 Versatel GmbH
 92.117.238.157/32 # Germany | Bavaria | 1&1 Versatel GmbH
-92.117.238.246/32 # Germany | Bavaria | 1&1 Versatel GmbH
 92.119.163.19/32 # United States | New York | HOST TELECOM LTD
 92.209.52.19/32 # Germany | Lower Saxony | Vodafone GmbH
 92.249.187.254/32 # Hungary | Budapest | 2Connect Telecommunications Infrastru...
@@ -924,7 +877,6 @@
 103.151.103.17/32 # United States | California | Clouvider Limited
 103.151.103.185/32 # United States | California | Clouvider Limited
 103.151.103.244/32 # United States | California | Clouvider Limited
-103.152.17.124/32 # United States | California | Clouvider Limited
 103.175.48.88/32 # Indonesia | Java | Indonesia Network Information Center
 103.175.48.89/32 # Indonesia | Java | Indonesia Network Information Center
 103.175.48.90/32 # Indonesia | Java | Indonesia Network Information Center
@@ -959,7 +911,6 @@
 108.190.232.155/32 # United States | Florida | Charter Communications LLC
 108.190.233.35/32 # United States | Florida | Charter Communications LLC
 109.72.43.66/32 # Netherlands | Provincie Noord-Holland | KPN B.V.
-109.76.79.106/32 # Ireland | Munster | Vodafone Ireland Limited
 109.76.107.31/32 # Ireland | Leinster | Vodafone Ireland Limited
 109.76.167.11/32 # Ireland | Leinster | Vodafone Ireland Limited
 109.77.71.147/32 # Ireland | Leinster | Vodafone Ireland Limited
@@ -968,7 +919,6 @@
 109.94.216.65/32 # United States | California | Clouvider Limited
 109.94.216.68/32 # United States | California | Clouvider Limited
 109.94.217.193/32 # United States | New York | Clouvider Limited
-109.94.218.138/32 # United States | Florida | Clouvider Limited
 109.94.218.244/32 # United States | Florida | Clouvider Limited
 109.104.153.203/32 # Netherlands | North Holland | Brainstorm Network, INC
 109.128.13.209/32 # Belgium | Flanders | Proximus NV
@@ -986,8 +936,6 @@
 110.159.166.212/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 110.159.188.64/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 110.185.104.180/32 # China | Sichuan | Chinanet Sichuan Telecom Internet Data C...
-111.0.112.167/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
-111.68.118.131/32 # Indonesia | Java | Varnion Technology Semesta, PT
 111.250.116.87/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 112.5.205.223/32 # China | Fujian Sheng | China Mobile Communications Group C...
 112.17.97.174/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
@@ -1019,7 +967,6 @@
 113.173.232.245/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.173.234.155/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 113.203.154.36/32 # Spain | Comunitat Valenciana | Orange Espagne SA
-114.27.67.85/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
 114.27.71.201/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
 114.27.78.217/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
 114.27.96.250/32 # Taiwan | Tainan | Chunghwa Telecom Co., Ltd.
@@ -1053,6 +1000,10 @@
 115.135.137.29/32 # Malaysia | Sarawak | TM TECHNOLOGY SERVICES SDN BHD
 115.135.137.82/32 # Malaysia | Sarawak | TM TECHNOLOGY SERVICES SDN BHD
 115.135.224.86/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
+115.171.53.53/32 # China | Beijing | China Networks Inter-Exchange
+115.171.53.111/32 # China | Beijing | China Networks Inter-Exchange
+115.171.53.235/32 # China | Beijing | China Networks Inter-Exchange
+115.171.53.250/32 # China | Beijing | China Networks Inter-Exchange
 115.190.211.216/32 # China | Beijing | Beijing Volcano Engine Technology Co., Ltd.
 115.190.244.27/32 # China | Beijing | Beijing Volcano Engine Technology Co., Ltd.
 115.192.169.104/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
@@ -1062,7 +1013,6 @@
 115.196.90.3/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 115.196.94.233/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 115.197.136.219/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
-115.204.140.241/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 115.204.224.134/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
 115.205.137.216/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 115.205.164.249/32 # China | Zhejiang Sheng | No.31, Jin-rong Street
@@ -1104,8 +1054,6 @@
 118.140.229.174/32 # Hong Kong | Hong Kong | HGC Global Communications Limited
 118.150.220.144/32 # Taiwan | New Taipei | DaDa Broadband LTD.
 118.163.207.80/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
-118.163.209.117/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
-118.163.209.118/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 118.172.250.39/32 # Thailand | Bangkok | TOT Public Company Limited
 118.175.156.118/32 # Thailand | Changwat Surat Thani | TOT Public Company Limited
 118.210.23.15/32 # Australia | New South Wales | TPG Internet Pty Ltd
@@ -1143,7 +1091,6 @@
 121.237.244.109/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 121.237.245.198/32 # China | Jiangsu Sheng | No.31,Jin-rong Street
 121.239.135.127/32 # China | Jiangsu Sheng | China Telecom
-122.116.223.128/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 122.117.4.162/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 122.118.4.32/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
 122.118.13.163/32 # Taiwan | Taichung | Chunghwa Telecom Co., Ltd.
@@ -1151,10 +1098,8 @@
 122.121.25.87/32 # Taiwan | Kaohsiung | Chunghwa Telecom Co., Ltd.
 122.121.61.244/32 # Taiwan | Kaohsiung | Chunghwa Telecom Co., Ltd.
 122.160.147.89/32 # India | Uttar Pradesh | Bharti Airtel Limited
-122.224.117.62/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 122.224.244.218/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 122.225.42.226/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
-122.234.146.43/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 123.20.129.251/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 123.20.132.144/32 # Vietnam | Ho Chi Minh City | VNPT Corp
 123.20.250.90/32 # Vietnam | Ho Chi Minh City | VNPT Corp
@@ -1170,7 +1115,6 @@
 123.184.77.41/32 # China | Liaoning Sheng | No.31,Jin-rong Street
 123.202.181.62/32 # Hong Kong | Hong Kong | Hong Kong Broadband Network Limited
 123.204.251.108/32 # Taiwan | Hsinchu | Digital United Inc.
-123.204.251.164/32 # Taiwan | Hsinchu | Digital United Inc.
 124.64.237.19/32 # China | Beijing | China Unicom Beijing Province Network
 124.77.151.97/32 # China | Shanghai | China Telecom Group
 124.93.2.76/32 # China | Liaoning Sheng | CHINA UNICOM China169 Backbone
@@ -1179,6 +1123,7 @@
 124.122.58.76/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
 124.122.58.225/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
 124.122.61.192/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
+124.122.61.197/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
 124.122.97.118/32 # Thailand | Changwat Nakhon Pathom | TRUE INTERNET CORPORAT...
 124.122.155.109/32 # Thailand | Bangkok | TRUE INTERNET CORPORATION CO. LTD.
 124.122.155.232/32 # Thailand | Bangkok | TRUE INTERNET CORPORATION CO. LTD.
@@ -1201,7 +1146,6 @@
 125.116.83.70/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 125.121.38.173/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 125.122.59.80/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
-125.130.165.85/32 # South Korea | Gyeonggi-do | Korea Telecom
 125.168.91.104/32 # Australia | Queensland | VOCUS PTY LTD
 125.228.34.134/32 # Taiwan | Taipei | Chunghwa Telecom Co., Ltd.
 125.236.228.164/32 # New Zealand | Auckland | Spark New Zealand Trading Limited
@@ -1216,11 +1160,9 @@
 130.49.15.218/32 # United States | Washington | ROUTE 95 LLC
 130.49.35.211/32 # United States | Washington | ROUTE 95 LLC
 130.49.52.189/32 # United States | Washington | ROUTE 95 LLC
-130.49.85.202/32 # United States | Washington | ROUTE 95 LLC
 130.49.102.87/32 # United States | Washington | ROUTE 95 LLC
 130.49.102.179/32 # United States | Washington | ROUTE 95 LLC
 130.49.126.109/32 # United States | Washington | ROUTE 95 LLC
-130.49.126.228/32 # United States | Washington | ROUTE 95 LLC
 130.49.214.20/32 # Russian Federation | Moskva | GTHost
 130.94.42.226/32 # Singapore | Central Singapore | LIGHT NODE LIMITED
 132.243.166.140/32 # Netherlands | Provincie Noord-Holland | ALEXHOST SRL
@@ -1232,30 +1174,24 @@
 135.106.26.84/32 # United States | Minnesota | ROUTE 95 LLC
 135.106.66.43/32 # United States | South Carolina | ROUTE 95 LLC
 135.106.85.192/32 # United States | Wisconsin | ROUTE 95 LLC
-135.106.85.207/32 # United States | Wisconsin | ROUTE 95 LLC
 135.106.94.5/32 # United States | Georgia | ROUTE 95 LLC
-135.106.94.238/32 # United States | District of Columbia | ROUTE 95 LLC
 135.106.107.81/32 # United States | Ohio | ROUTE 95 LLC
 135.136.55.88/32 # Japan | Tokyo | M247 Europe SRL
 135.136.98.188/32 # Singapore | Central Singapore | M247 Europe SRL
 135.136.98.219/32 # Singapore | Central Singapore | M247 Europe SRL
 136.234.141.158/32 # United States | Arizona | ROUTE 95 LLC
-136.234.141.189/32 # United States | Texas | ROUTE 95 LLC
-136.234.142.36/32 # United States | Texas | ROUTE 95 LLC
 136.234.239.132/32 # United States | District of Columbia | ROUTE 95 LLC
-136.234.240.114/32 # United States | Nevada | ROUTE 95 LLC
 136.234.241.122/32 # United States | Texas | ROUTE 95 LLC
-136.234.241.168/32 # United States | Texas | ROUTE 95 LLC
 136.234.242.31/32 # United States | Illinois | ROUTE 95 LLC
 136.234.242.71/32 # United States | Illinois | ROUTE 95 LLC
 138.19.132.24/32 # Hong Kong | Hong Kong | Hong Kong Broadband Network Limited
 138.124.101.92/32 # Netherlands | North Holland | AEZA INTERNATIONAL LTD
-138.130.44.210/32 # Australia | Victoria | Telstra Limited
 138.130.50.165/32 # Australia | Victoria | Telstra Limited
+138.199.43.74/32 # United States | Washington | Datacamp Limited
+138.199.43.98/32 # United States | Washington | Datacamp Limited
 138.249.112.47/32 # United States | Florida | Clouvider Limited
 138.249.131.208/32 # United States | District of Columbia | Clouvider Limited
 138.249.132.180/32 # Canada | Ontario | Clouvider Limited
-138.249.139.54/32 # United States | California | Clouvider Limited
 138.249.139.62/32 # United States | California | Clouvider Limited
 138.249.139.145/32 # United States | California | Clouvider Limited
 138.249.167.55/32 # United States | District of Columbia | Clouvider Limited
@@ -1265,14 +1201,10 @@
 138.249.170.135/32 # United States | California | Clouvider Limited
 138.249.170.225/32 # United States | California | Clouvider Limited
 138.249.208.213/32 # United States | California | Clouvider Limited
-138.249.208.229/32 # United States | California | Clouvider Limited
 138.249.222.108/32 # United States | New York | Clouvider Limited
 138.249.223.57/32 # United States | District of Columbia | Clouvider Limited
 138.249.223.186/32 # United States | District of Columbia | Clouvider Limited
-138.249.237.212/32 # Canada | Ontario | Clouvider Limited
-138.249.237.250/32 # Canada | Ontario | Clouvider Limited
 138.249.238.21/32 # United States | California | Clouvider Limited
-138.249.238.72/32 # United States | California | Clouvider Limited
 138.249.238.144/32 # United States | California | Clouvider Limited
 138.249.239.4/32 # United States | New York | Clouvider Limited
 139.84.170.230/32 # India | Uttar Pradesh | The Constant Company, LLC
@@ -1280,26 +1212,19 @@
 139.178.114.179/32 # Austria | Oberosterreich | Energie AG Oberoesterreich Serv...
 140.205.220.98/32 # China | Zhejiang | Hangzhou Alibaba Advertising CO.,LTD.
 141.133.3.82/32 # United States | Arkansas | Clouvider Limited
-141.133.3.169/32 # United States | Arkansas | Clouvider Limited
 141.133.3.192/32 # United States | Arkansas | Clouvider Limited
 141.133.4.53/32 # United States | Alaska | Clouvider Limited
 141.133.5.42/32 # United States | Arkansas | Clouvider Limited
 141.133.5.148/32 # United States | Arkansas | Clouvider Limited
 141.133.5.187/32 # United States | Arkansas | Clouvider Limited
-141.133.5.238/32 # United States | Arkansas | Clouvider Limited
 141.133.6.36/32 # United States | New Hampshire | Clouvider Limited
 141.133.6.236/32 # United States | New Hampshire | Clouvider Limited
 141.133.7.31/32 # United States | Kansas | Clouvider Limited
-141.133.7.50/32 # United States | Kansas | Clouvider Limited
 141.133.10.180/32 # United States | Missouri | Clouvider Limited
 141.133.10.239/32 # United States | Missouri | Clouvider Limited
-141.133.34.113/32 # Canada | Yukon | ROUTE 95 LLC
-141.133.34.122/32 # Canada | Yukon | ROUTE 95 LLC
-141.133.35.191/32 # Canada | Alberta | ROUTE 95 LLC
 141.133.44.7/32 # United States | Nevada | Clouvider Limited
 141.133.46.47/32 # United States | Alabama | Clouvider Limited
 141.133.46.201/32 # United States | Alabama | Clouvider Limited
-141.133.47.16/32 # United States | Utah | Clouvider Limited
 141.133.47.43/32 # United States | Utah | Clouvider Limited
 141.133.47.121/32 # United States | Utah | Clouvider Limited
 141.133.48.253/32 # United States | South Carolina | Clouvider Limited
@@ -1313,15 +1238,11 @@
 141.133.78.4/32 # United States | District of Columbia | Clouvider Limited
 141.133.78.66/32 # United States | District of Columbia | Clouvider Limited
 141.133.78.102/32 # United States | District of Columbia | Clouvider Limited
-141.133.79.168/32 # United States | Michigan | Clouvider Limited
 141.133.80.183/32 # United States | Louisiana | Clouvider Limited
-141.133.81.20/32 # United States | New Mexico | Clouvider Limited
 141.133.82.146/32 # United States | Iowa | Clouvider Limited
 141.133.84.9/32 # United States | Massachusetts | Clouvider Limited
 141.133.84.188/32 # United States | Massachusetts | Clouvider Limited
 141.133.85.25/32 # United States | Louisiana | Clouvider Limited
-141.133.85.73/32 # United States | Louisiana | Clouvider Limited
-141.133.85.81/32 # United States | Louisiana | Clouvider Limited
 141.133.85.165/32 # United States | Louisiana | Clouvider Limited
 141.133.95.184/32 # United States | District of Columbia | ROUTE 95 LLC
 141.133.122.129/32 # United States | Wisconsin | Clouvider Limited
@@ -1330,10 +1251,7 @@
 141.133.124.39/32 # United States | Vermont | Clouvider Limited
 141.133.124.132/32 # United States | Vermont | Clouvider Limited
 141.133.125.88/32 # United States | New Jersey | Clouvider Limited
-141.133.125.107/32 # United States | New Jersey | Clouvider Limited
-141.133.126.162/32 # United States | North Dakota | Clouvider Limited
 141.133.126.181/32 # United States | North Dakota | Clouvider Limited
-141.133.126.232/32 # United States | North Dakota | Clouvider Limited
 142.11.206.73/32 # United States | Washington | Hostwinds Llc.
 142.93.242.144/32 # United States | New Jersey | Digitalocean, LLC
 142.249.242.156/32 # United States | Oklahoma | Byte Node LLC
@@ -1382,9 +1300,7 @@
 151.83.53.163/32 # Italy | Toscana | WIND TRE S.P.A.
 151.84.168.221/32 # Italy | Trentino-Alto Adige | WIND TRE S.P.A.
 152.42.7.15/32 # United States | Tennessee | Meriwether Lewis Electric Coop...
-152.234.161.8/32 # United States | New York | Clouvider Limited
 152.234.161.229/32 # United States | New York | Clouvider Limited
-152.234.161.250/32 # United States | New York | Clouvider Limited
 152.234.164.11/32 # United States | Colorado | Clouvider Limited
 152.234.167.4/32 # United States | Florida | Clouvider Limited
 152.234.167.11/32 # United States | Florida | Clouvider Limited
@@ -1395,24 +1311,18 @@
 152.234.169.37/32 # United States | Texas | Clouvider Limited
 152.234.171.33/32 # United States | Nevada | Clouvider Limited
 152.234.171.47/32 # United States | Nevada | Clouvider Limited
-152.234.173.4/32 # United States | Ohio | Clouvider Limited
 152.234.173.32/32 # United States | Ohio | Clouvider Limited
 152.234.174.29/32 # United States | California | Clouvider Limited
 152.234.174.207/32 # United States | California | Clouvider Limited
 152.234.175.96/32 # United States | New York | Clouvider Limited
-152.234.175.189/32 # United States | New York | Clouvider Limited
 152.234.175.249/32 # United States | New York | Clouvider Limited
 153.75.82.220/32 # United States | Utah | RouterHosting LLC
 153.80.13.144/32 # United States | Florida | ROUTE 95 LLC
-153.80.19.14/32 # United States | Florida | ROUTE 95 LLC
 153.80.44.210/32 # United States | Florida | ROUTE 95 LLC
 153.80.108.14/32 # United States | Florida | ROUTE 95 LLC
 153.80.108.109/32 # United States | Florida | ROUTE 95 LLC
-153.80.142.91/32 # United States | Florida | ROUTE 95 LLC
 153.80.142.150/32 # United States | Florida | ROUTE 95 LLC
-153.80.143.177/32 # United States | Florida | ROUTE 95 LLC
 153.80.144.205/32 # United States | Florida | ROUTE 95 LLC
-153.80.145.4/32 # United States | Florida | ROUTE 95 LLC
 153.80.155.10/32 # United States | Florida | ROUTE 95 LLC
 153.80.156.31/32 # United States | Florida | ROUTE 95 LLC
 153.80.158.61/32 # United States | Florida | ROUTE 95 LLC
@@ -1430,12 +1340,8 @@
 155.2.191.179/32 # United States | Ohio | Host Universal Pty Ltd
 155.2.191.183/32 # United States | Ohio | Host Universal Pty Ltd
 155.2.191.241/32 # United States | Ohio | Host Universal Pty Ltd
-155.212.41.148/32 # United States | Washington | ROUTE 95 LLC
 155.212.66.233/32 # United States | Washington | ROUTE 95 LLC
 155.212.77.50/32 # United States | Washington | ROUTE 95 LLC
-155.212.77.120/32 # United States | Washington | ROUTE 95 LLC
-155.212.102.215/32 # United States | Washington | ROUTE 95 LLC
-155.212.114.153/32 # United States | Washington | ROUTE 95 LLC
 155.212.114.163/32 # United States | Washington | ROUTE 95 LLC
 155.212.125.8/32 # United States | Washington | ROUTE 95 LLC
 156.229.238.99/32 # United States | California | Clouvider Limited
@@ -1469,8 +1375,6 @@
 156.249.100.161/32 # United States | District of Columbia | XServer OU
 156.249.102.138/32 # United States | District of Columbia | XServer OU
 157.22.1.25/32 # Canada | British Columbia | IT HOSTLINE LTD
-157.22.5.64/32 # Canada | Northwest Territories | IT HOSTLINE LTD
-157.22.5.234/32 # Canada | Northwest Territories | IT HOSTLINE LTD
 157.173.219.148/32 # India | Maharashtra | Hostinger International Limited
 157.180.40.106/32 # Finland | Mainland Finland | Hetzner Online GmbH
 157.254.167.12/32 # United States | Maryland | TierPoint, LLC
@@ -1482,16 +1386,10 @@
 162.33.179.149/32 # United States | Illinois | Bl Networks
 162.216.5.130/32 # United States | Florida | Hivelocity, Inc.
 163.21.233.232/32 # Taiwan | Taipei | Taiwan Academic Network TANet Informatio...
-163.21.233.233/32 # Taiwan | Taipei | Taiwan Academic Network TANet Informatio...
 164.90.129.126/32 # United States | New Jersey | Digitalocean, LLC
 167.71.25.116/32 # United States | New Jersey | DigitalOcean, LLC
 168.113.15.247/32 # United States | Iowa | HOST TELECOM LTD
 168.113.38.139/32 # United States | Minnesota | HOST TELECOM LTD
-168.113.46.185/32 # Canada | Nova Scotia | HOST TELECOM LTD
-168.113.48.68/32 # Canada | Nunavut | HOST TELECOM LTD
-168.113.48.74/32 # Canada | Nunavut | HOST TELECOM LTD
-168.113.75.64/32 # Canada | Alberta | HOST TELECOM LTD
-168.113.75.227/32 # Canada | Alberta | HOST TELECOM LTD
 168.113.76.211/32 # Canada | Saskatchewan | HOST TELECOM LTD
 168.113.90.62/32 # United States | North Carolina | HOST TELECOM LTD
 168.167.228.109/32 # Botswana | Gaborone | Botswana Telecommunications Corporation
@@ -1502,19 +1400,15 @@
 169.150.203.18/32 # United States | California | Datacamp Limited
 169.150.203.20/32 # United States | California | Datacamp Limited
 170.168.103.208/32 # Germany | Berlin | GTHost
-170.168.215.216/32 # United States | District of Columbia | ROUTE 95 LLC
 170.168.230.35/32 # United States | District of Columbia | ROUTE 95 LLC
-170.168.230.153/32 # United States | District of Columbia | ROUTE 95 LLC
 170.205.31.28/32 # United States | California | Advin Services LLC
 171.8.85.117/32 # China | Henan Sheng | No.31,Jin-rong Street
-171.83.114.171/32 # China | Hubei Sheng | China Telecom
 171.96.231.125/32 # Thailand | Bangkok | TRUE INTERNET CORPORATION CO. LTD.
 171.100.117.76/32 # Thailand | Changwat Phichit | TRUE INTERNET CORPORATION CO...
 171.100.135.14/32 # Thailand | Changwat Phitsanulok | TRUE INTERNET CORPORATIO...
 171.100.135.215/32 # Thailand | Changwat Phitsanulok | TRUE INTERNET CORPORATIO...
 171.117.26.205/32 # China | Shanxi Sheng | CHINA UNICOM China169 Backbone
 171.117.27.57/32 # China | Shanxi Sheng | CHINA UNICOM China169 Backbone
-171.117.27.175/32 # China | Shanxi Sheng | CHINA UNICOM China169 Backbone
 171.224.241.88/32 # Vietnam | Hanoi | Viettel Group
 171.232.141.88/32 # Vietnam | Hanoi | Viettel Group
 171.237.47.59/32 # Vietnam | Tinh Lang Son | Viettel Group
@@ -1527,6 +1421,7 @@
 173.249.252.102/32 # United States | Illinois | tzulo inc
 173.249.252.170/32 # United States | Illinois | tzulo inc
 173.249.253.87/32 # United States | Illinois | tzulo inc
+173.249.253.120/32 # United States | Illinois | tzulo inc
 173.249.253.169/32 # United States | Illinois | tzulo inc
 173.249.253.233/32 # United States | Illinois | tzulo inc
 174.62.80.116/32 # United States | California | Comcast Cable Communications,...
@@ -1547,8 +1442,6 @@
 176.67.190.77/32 # Denmark | Region Sjaelland | GlobalConnect A/S
 176.70.58.162/32 # Sweden | Stockholm County | Tele2 Sverige AB
 176.71.163.62/32 # Sweden | Stockholm County | Tele2 Sverige AB
-176.94.144.28/32 # Germany | Thuringia | Vodafone GmbH
-176.103.68.165/32 # Ukraine | Kyiv | FOP Makurin Stanislav Volodimirovich
 176.109.49.41/32 # Poland | Masovian Voivodeship | YNET MANAGEMENT PAWEL SKRO...
 176.125.242.155/32 # Republic of Moldova | Chisinau | ALEXHOST SRL
 176.144.219.3/32 # France | Ile-de-France | Bouygues Telecom SA
@@ -1559,13 +1452,11 @@
 176.249.216.234/32 # United Kingdom | England | Sky UK Limited
 177.1.48.18/32 # United States | New York | Clouvider Limited
 177.1.49.60/32 # United States | California | Clouvider Limited
-177.1.49.114/32 # United States | California | Clouvider Limited
 177.1.51.189/32 # United States | California | Clouvider Limited
 177.1.52.228/32 # United States | Arizona | Clouvider Limited
 177.1.55.122/32 # United States | Texas | Clouvider Limited
 177.1.55.144/32 # United States | Texas | Clouvider Limited
 177.1.56.29/32 # United States | Nevada | Clouvider Limited
-177.1.57.45/32 # United States | Texas | Clouvider Limited
 177.1.59.11/32 # United States | North Carolina | Clouvider Limited
 177.1.63.7/32 # United States | California | Clouvider Limited
 177.1.63.78/32 # United States | California | Clouvider Limited
@@ -1580,20 +1471,14 @@
 177.177.171.42/32 # United States | Pennsylvania | HOST TELECOM LTD
 177.177.176.190/32 # United States | District of Columbia | HOST TELECOM LTD
 177.177.176.227/32 # United States | District of Columbia | HOST TELECOM LTD
-177.177.180.137/32 # United States | Illinois | Clouvider Limited
 177.202.192.40/32 # United States | California | Clouvider Limited
 177.202.192.224/32 # United States | California | Clouvider Limited
 177.202.193.77/32 # United States | Nevada | Clouvider Limited
-177.202.196.101/32 # United States | Texas | Clouvider Limited
-177.202.199.17/32 # United States | California | Clouvider Limited
 177.202.199.99/32 # United States | California | Clouvider Limited
 177.202.200.68/32 # United States | Florida | Clouvider Limited
 177.202.200.96/32 # United States | Florida | Clouvider Limited
-177.202.201.30/32 # United States | Texas | Clouvider Limited
 177.202.206.4/32 # United States | California | Clouvider Limited
-177.202.206.117/32 # United States | California | Clouvider Limited
 177.202.206.147/32 # United States | California | Clouvider Limited
-177.202.207.25/32 # United States | New York | Clouvider Limited
 177.202.207.41/32 # United States | New York | Clouvider Limited
 177.202.207.93/32 # United States | New York | Clouvider Limited
 178.16.52.58/32 # Germany | Hesse | Omegatech LTD
@@ -1619,25 +1504,19 @@
 179.66.200.93/32 # United States | New York | Clouvider Limited
 179.66.200.103/32 # United States | New York | Clouvider Limited
 179.66.205.76/32 # United States | District of Columbia | HOST TELECOM LTD
-179.66.205.114/32 # United States | District of Columbia | HOST TELECOM LTD
 179.66.208.19/32 # United States | District of Columbia | HOST TELECOM LTD
-179.66.210.82/32 # United States | District of Columbia | HOST TELECOM LTD
 179.66.210.92/32 # United States | District of Columbia | HOST TELECOM LTD
 179.66.218.25/32 # United States | District of Columbia | HOST TELECOM LTD
-179.66.226.22/32 # United States | California | Clouvider Limited
 179.66.226.200/32 # United States | California | Clouvider Limited
-179.66.233.52/32 # United States | District of Columbia | HOST TELECOM LTD
 179.66.242.74/32 # United States | Wisconsin | HOST TELECOM LTD
 179.66.242.76/32 # United States | Wisconsin | HOST TELECOM LTD
 179.66.255.130/32 # United States | New York | Clouvider Limited
 180.72.64.114/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
-180.72.78.180/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 180.72.88.208/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 180.72.91.72/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 180.72.95.155/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 180.72.209.166/32 # Malaysia | Kuala Lumpur | TM TECHNOLOGY SERVICES SDN BHD
 180.73.75.72/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
-180.74.0.29/32 # Malaysia | Kuala Lumpur | TM TECHNOLOGY SERVICES SDN BHD
 180.74.30.165/32 # Malaysia | Selangor | TM TECHNOLOGY SERVICES SDN BHD
 180.74.38.135/32 # Malaysia | Kuala Lumpur | TM TECHNOLOGY SERVICES SDN BHD
 180.74.63.41/32 # Malaysia | Kuala Lumpur | TM TECHNOLOGY SERVICES SDN BHD
@@ -1692,7 +1571,6 @@
 183.158.122.12/32 # China | Zhejiang Sheng | No.31,Jin-rong Street
 183.179.136.244/32 # Hong Kong | Hong Kong | Hong Kong Broadband Network Limited
 183.236.29.245/32 # China | Guangdong Sheng | China Mobile Communications Grou...
-183.247.167.212/32 # China | Zhejiang Sheng | China Mobile Communications Corpo...
 183.251.17.32/32 # China | Fujian Sheng | China Mobile Communications Group C...
 184.23.235.2/32 # United States | California | Sonic Telecom LLC
 184.82.142.133/32 # Thailand | Changwat Chon Buri | Advanced Wireless Network ...
@@ -1708,19 +1586,17 @@
 185.81.71.238/32 # United States | Maine | Clouvider Limited
 185.82.126.91/32 # Latvia | Riga | Sia Nano IT
 185.86.79.95/32 # Ukraine | Khmelnytskyi Oblast | gmhost Mulgin Alexander Se...
-185.94.67.61/32 # United States | New York | Clouvider Limited
 185.94.67.154/32 # United States | New York | Clouvider Limited
 185.94.67.167/32 # United States | New York | Clouvider Limited
 185.121.233.78/32 # Netherlands | North Holland | SERVERS TECH FZCO
-185.128.41.124/32 # United States | New York | Clouvider Limited
 185.128.41.216/32 # United States | New York | Clouvider Limited
 185.128.42.144/32 # United States | New York | Clouvider Limited
 185.128.43.41/32 # United States | New York | Clouvider Limited
-185.128.43.60/32 # United States | New York | Clouvider Limited
 185.128.43.79/32 # United States | New York | Clouvider Limited
 185.128.224.210/32 # United States | New York | Clouvider Limited
 185.135.86.149/32 # Latvia | Vidzeme | Melbikomas Uab
-185.156.46.168/32 # United States | District of Columbia | Datacamp Limited
+185.156.46.134/32 # United States | District of Columbia | Datacamp Limited
+185.156.46.151/32 # United States | District of Columbia | Datacamp Limited
 185.166.170.95/32 # Poland | Masovian Voivodeship | YNET MANAGEMENT PAWEL SKRO...
 185.198.234.10/32 # Netherlands | North Holland | Royalehosting BV
 185.205.172.58/32 # United Kingdom | England | Telcom Networks Limited
@@ -1734,53 +1610,38 @@
 186.240.176.55/32 # United States | Florida | Clouvider Limited
 186.240.176.57/32 # United States | Florida | Clouvider Limited
 186.240.179.29/32 # United States | Washington | Clouvider Limited
-186.240.179.79/32 # United States | Washington | Clouvider Limited
 186.240.180.151/32 # United States | Indiana | Clouvider Limited
-186.240.181.7/32 # United States | Ohio | Clouvider Limited
 186.240.181.35/32 # United States | Ohio | Clouvider Limited
 186.240.182.6/32 # United States | North Carolina | Clouvider Limited
 186.240.185.218/32 # United States | California | Clouvider Limited
 186.240.186.21/32 # United States | California | Clouvider Limited
 186.240.186.58/32 # United States | California | Clouvider Limited
-186.243.128.145/32 # United States | New York | Clouvider Limited
 186.243.141.94/32 # United States | District of Columbia | Clouvider Limited
 186.243.141.120/32 # United States | District of Columbia | Clouvider Limited
-186.243.142.2/32 # United States | Illinois | Clouvider Limited
 186.243.142.6/32 # United States | Illinois | Clouvider Limited
 186.243.142.31/32 # United States | Illinois | Clouvider Limited
 186.243.144.116/32 # United States | New York | Clouvider Limited
 186.243.145.66/32 # United States | District of Columbia | Clouvider Limited
-186.243.145.123/32 # United States | District of Columbia | Clouvider Limited
-186.243.147.140/32 # United States | New York | Clouvider Limited
 186.243.147.184/32 # United States | New York | Clouvider Limited
 186.243.149.81/32 # United States | Illinois | Clouvider Limited
 186.243.149.129/32 # United States | Illinois | Clouvider Limited
-186.243.150.13/32 # United States | Illinois | Clouvider Limited
 186.243.150.15/32 # United States | District of Columbia | Clouvider Limited
-186.243.150.61/32 # United States | Illinois | Clouvider Limited
 186.243.150.247/32 # United States | District of Columbia | Clouvider Limited
-186.243.151.18/32 # United States | New York | Clouvider Limited
-186.243.151.51/32 # United States | New York | Clouvider Limited
 186.243.151.124/32 # United States | New York | Clouvider Limited
 186.243.185.56/32 # United States | Illinois | Clouvider Limited
 186.243.186.128/32 # United States | District of Columbia | Clouvider Limited
 186.243.189.62/32 # United States | District of Columbia | Clouvider Limited
-186.243.189.82/32 # United States | District of Columbia | Clouvider Limited
 186.243.194.42/32 # United States | New York | Clouvider Limited
 186.243.194.111/32 # United States | New York | Clouvider Limited
 186.243.198.218/32 # United States | New York | Clouvider Limited
-186.243.233.66/32 # United States | District of Columbia | Clouvider Limited
 186.243.233.203/32 # United States | District of Columbia | Clouvider Limited
 186.243.234.34/32 # United States | Illinois | Clouvider Limited
 186.243.235.150/32 # United States | New York | Clouvider Limited
 186.243.237.192/32 # United States | District of Columbia | Clouvider Limited
 186.243.237.242/32 # United States | District of Columbia | Clouvider Limited
 186.243.239.37/32 # United States | New York | Clouvider Limited
-186.243.239.56/32 # United States | New York | Clouvider Limited
 186.243.239.75/32 # United States | New York | Clouvider Limited
 186.243.242.4/32 # United States | New York | Clouvider Limited
-186.243.242.82/32 # United States | New York | Clouvider Limited
-186.243.242.124/32 # United States | New York | Clouvider Limited
 186.243.254.82/32 # United States | Illinois | Clouvider Limited
 186.243.254.136/32 # United States | Illinois | Clouvider Limited
 186.243.255.52/32 # United States | District of Columbia | Clouvider Limited
@@ -1788,10 +1649,8 @@
 186.246.56.171/32 # United States | District of Columbia | Clouvider Limited
 186.246.57.94/32 # United States | Illinois | Clouvider Limited
 186.246.57.249/32 # United States | Illinois | Clouvider Limited
-186.246.60.30/32 # United States | New York | Clouvider Limited
 186.246.60.46/32 # United States | New York | Clouvider Limited
 186.246.60.189/32 # United States | New York | Clouvider Limited
-186.246.80.11/32 # United States | New York | Clouvider Limited
 186.246.80.137/32 # United States | New York | Clouvider Limited
 186.246.103.229/32 # United States | District of Columbia | Clouvider Limited
 186.246.103.244/32 # United States | District of Columbia | Clouvider Limited
@@ -1804,11 +1663,8 @@
 187.13.83.102/32 # United States | New York | Clouvider Limited
 187.13.83.111/32 # United States | New York | Clouvider Limited
 187.13.88.63/32 # United States | California | Clouvider Limited
-187.13.88.179/32 # United States | California | Clouvider Limited
-187.13.91.3/32 # United States | District of Columbia | HOST TELECOM LTD
 187.13.91.63/32 # United States | Louisiana | HOST TELECOM LTD
 187.13.95.41/32 # United States | Illinois | Clouvider Limited
-187.13.98.5/32 # United States | District of Columbia | HOST TELECOM LTD
 187.13.102.112/32 # United States | Texas | Clouvider Limited
 187.13.102.117/32 # United States | Texas | Clouvider Limited
 187.13.102.209/32 # United States | Texas | Clouvider Limited
@@ -1827,18 +1683,14 @@
 187.15.26.203/32 # United States | Delaware | HOST TELECOM LTD
 187.15.34.195/32 # United States | Illinois | Clouvider Limited
 187.15.58.85/32 # United States | District of Columbia | HOST TELECOM LTD
-187.52.192.66/32 # United States | California | Clouvider Limited
 187.52.192.129/32 # United States | California | Clouvider Limited
 187.52.192.131/32 # United States | California | Clouvider Limited
-187.52.193.55/32 # United States | California | Clouvider Limited
 187.52.195.93/32 # United States | Nevada | Clouvider Limited
-187.52.197.88/32 # United States | California | Clouvider Limited
 187.52.199.54/32 # United States | Ohio | Clouvider Limited
 187.52.200.4/32 # United States | North Carolina | Clouvider Limited
 187.52.200.7/32 # United States | North Carolina | Clouvider Limited
 187.52.200.110/32 # United States | North Carolina | Clouvider Limited
 187.52.205.27/32 # United States | Texas | Clouvider Limited
-187.52.206.5/32 # United States | New York | Clouvider Limited
 187.52.206.15/32 # United States | New York | Clouvider Limited
 187.52.206.20/32 # United States | New York | Clouvider Limited
 187.126.33.250/32 # United States | Florida | Clouvider Limited
@@ -1847,18 +1699,14 @@
 187.126.37.14/32 # United States | New York | Clouvider Limited
 187.126.39.8/32 # United States | Nevada | Clouvider Limited
 187.126.39.10/32 # United States | Nevada | Clouvider Limited
-187.126.39.94/32 # United States | Nevada | Clouvider Limited
 187.126.39.96/32 # United States | Nevada | Clouvider Limited
 187.126.40.50/32 # United States | Texas | Clouvider Limited
 187.126.41.46/32 # United States | Arizona | Clouvider Limited
 187.126.41.63/32 # United States | Arizona | Clouvider Limited
-187.126.43.2/32 # United States | Ohio | Clouvider Limited
 187.126.43.22/32 # United States | Ohio | Clouvider Limited
-187.126.45.3/32 # United States | Texas | Clouvider Limited
 187.126.45.37/32 # United States | Texas | Clouvider Limited
 187.126.45.84/32 # United States | Texas | Clouvider Limited
 187.126.47.10/32 # United States | California | Clouvider Limited
-187.126.47.23/32 # United States | California | Clouvider Limited
 187.209.38.30/32 # Mexico | Estado de Nuevo Leon | Uninet S.A. de C.V.
 187.209.153.207/32 # Mexico | Estado de Nuevo Leon | Uninet S.A. de C.V.
 188.61.48.210/32 # Switzerland | Cantone Ticino | Swisscom Schweiz AG
@@ -1874,7 +1722,6 @@
 188.214.34.20/32 # Cyprus | South Cyprus | Edis GmbH
 188.216.3.197/32 # Italy | Piemonte | Fastweb SpA
 188.255.12.53/32 # Russian Federation | Moskva | PJSC Rostelecom
-189.29.10.141/32 # Brazil | Sao Paulo | Claro NXT Telecomunicacoes Ltda
 189.85.161.90/32 # Brazil | Santa Catarina | Empresa Catarinense de Tecnologi...
 189.130.5.134/32 # Mexico | Ciudad de Mexico | Uninet S.A. de C.V.
 189.130.17.110/32 # Mexico | Ciudad de Mexico | Uninet S.A. de C.V.
@@ -1912,15 +1759,12 @@
 190.229.159.22/32 # Argentina | Ciudad Autónoma de Buenos Aires | Telecom Arge...
 190.229.171.218/32 # Argentina | Buenos Aires | Telecom Argentina S.A.
 192.109.138.65/32 # Netherlands | Limburg | Colocatel Inc.
-192.109.225.122/32 # Russian Federation | Kirov Oblast | Gorodskie Telekommunik...
 192.144.16.167/32 # United States | California | Clouvider Limited
 192.155.101.99/32 # United States | Missouri | velia.net
 192.252.186.62/32 # Hong Kong | Hong Kong | CTG Server Limited
 192.255.141.13/32 # United States | Texas | HostPapa
 193.17.42.42/32 # United States | New York | Clouvider Limited
-193.17.42.77/32 # United States | New York | Clouvider Limited
 193.17.42.138/32 # United States | New York | Clouvider Limited
-193.25.248.54/32 # Poland | Silesian Voivodeship | ALICJA MANIERA trading as ...
 193.26.115.42/32 # United States | Florida | 1337 Services GmbH
 193.29.57.37/32 # Germany | Hessen | Michael Sebastian Schinzel trading as I...
 193.36.231.119/32 # United States | Alabama | Clouvider Limited
@@ -1934,11 +1778,9 @@
 193.160.217.249/32 # United States | Illinois | Clouvider Limited
 193.160.218.85/32 # United States | Montana | Clouvider Limited
 193.160.218.119/32 # United States | Montana | Clouvider Limited
-193.176.21.199/32 # United States | Washington | ROUTE 95 LLC
 193.187.106.39/32 # United States | District of Columbia | IT HOSTLINE LTD
 193.228.129.230/32 # Canada | Ontario | Clouvider Limited
 193.228.131.10/32 # United States | New York | Clouvider Limited
-193.228.131.71/32 # United States | New York | Clouvider Limited
 193.228.131.122/32 # United States | New York | Clouvider Limited
 193.228.131.148/32 # United States | New York | Clouvider Limited
 193.233.126.43/32 # Netherlands | North Holland | Digital Hosting Provider LLC
@@ -1955,8 +1797,6 @@
 194.127.166.222/32 # Japan | Osaka | Owl Limited
 194.156.103.193/32 # Armenia | Yerevan | Perviy TSOD LLC
 194.156.104.29/32 # United States | New York | IT HOSTLINE LTD
-194.156.104.186/32 # United States | District of Columbia | IT HOSTLINE LTD
-194.156.106.80/32 # United States | District of Columbia | IT HOSTLINE LTD
 194.156.106.177/32 # United States | District of Columbia | IT HOSTLINE LTD
 194.164.172.158/32 # Spain | Madrid | IONOS SE
 195.3.222.251/32 # Poland | Masovian Voivodeship | Mevspace Sp. Z O.O.
@@ -1965,7 +1805,6 @@
 195.69.161.56/32 # United States | New York | Clouvider Limited
 195.69.162.19/32 # United States | New York | Clouvider Limited
 195.69.162.78/32 # United States | New York | Clouvider Limited
-195.69.162.208/32 # United States | New York | Clouvider Limited
 195.82.146.180/32 # Estonia | Harju maakond | Vault Dweller OU
 195.82.147.188/32 # Estonia | Harju maakond | Vault Dweller OU
 195.132.187.222/32 # France | Ile-de-France | Societe Francaise Du Radiotelepho...
@@ -1977,7 +1816,6 @@
 195.235.98.146/32 # Spain | Comunidad de Madrid | TELEFONICA DE ESPANA S.A.U.
 195.240.112.180/32 # Netherlands | Provincie Noord-Holland | KPN B.V.
 195.240.214.192/32 # Netherlands | Provincie Utrecht | KPN B.V.
-195.251.58.132/32 # Greece | Western Greece | National Infrastructures for Res...
 196.251.86.145/32 # Netherlands | North Holland | internet security cheapy.host
 196.251.116.219/32 # Netherlands | North Holland | internet secuirty Nybula
 197.248.195.22/32 # Kenya | Nairobi City | Safaricom Limited
@@ -1988,8 +1826,6 @@
 199.233.217.13/32 # United States | California | TASTY LIME
 200.225.160.51/32 # United States | New York | Clouvider Limited
 200.225.161.126/32 # United States | California | Clouvider Limited
-200.225.161.234/32 # United States | California | Clouvider Limited
-200.225.162.13/32 # United States | California | Clouvider Limited
 200.225.162.30/32 # United States | California | Clouvider Limited
 200.225.162.81/32 # United States | California | Clouvider Limited
 200.225.167.38/32 # United States | Colorado | Clouvider Limited
@@ -1998,13 +1834,11 @@
 200.225.175.17/32 # United States | Washington | Clouvider Limited
 200.225.176.99/32 # United States | California | Clouvider Limited
 200.225.177.28/32 # United States | Texas | Clouvider Limited
-200.225.177.48/32 # United States | Texas | Clouvider Limited
 200.225.184.3/32 # United States | Indiana | Clouvider Limited
 200.225.184.109/32 # United States | Indiana | Clouvider Limited
 200.225.187.69/32 # United States | Texas | Clouvider Limited
 200.225.189.36/32 # United States | Arizona | Clouvider Limited
 200.225.189.57/32 # United States | Arizona | Clouvider Limited
-200.225.189.128/32 # United States | Arizona | Clouvider Limited
 200.225.190.86/32 # United States | Nevada | Clouvider Limited
 200.225.191.24/32 # United States | California | Clouvider Limited
 201.4.96.54/32 # United States | New York | Clouvider Limited
@@ -2014,20 +1848,14 @@
 201.4.99.18/32 # United States | Florida | Clouvider Limited
 201.4.101.15/32 # United States | California | Clouvider Limited
 201.4.101.147/32 # United States | California | Clouvider Limited
-201.4.101.252/32 # United States | California | Clouvider Limited
 201.4.103.2/32 # United States | Washington | Clouvider Limited
 201.4.103.13/32 # United States | Washington | Clouvider Limited
-201.4.103.41/32 # United States | Washington | Clouvider Limited
 201.4.110.251/32 # United States | Texas | Clouvider Limited
 201.4.111.16/32 # United States | Indiana | Clouvider Limited
-201.4.111.110/32 # United States | Indiana | Clouvider Limited
 201.4.112.16/32 # United States | New York | Clouvider Limited
 201.4.112.38/32 # United States | New York | Clouvider Limited
-201.4.112.68/32 # United States | New York | Clouvider Limited
-201.4.113.20/32 # United States | Colorado | Clouvider Limited
 201.4.113.47/32 # United States | Colorado | Clouvider Limited
 201.4.120.58/32 # United States | California | Clouvider Limited
-201.4.123.234/32 # United States | Texas | Clouvider Limited
 201.4.125.107/32 # United States | Texas | Clouvider Limited
 201.4.125.108/32 # United States | Texas | Clouvider Limited
 201.4.126.28/32 # United States | California | Clouvider Limited
@@ -2085,7 +1913,6 @@
 212.86.34.204/32 # Germany | Land Berlin | DNS NET Internet Service GmbH
 212.86.55.209/32 # Germany | Land Berlin | DNS NET Internet Service GmbH
 212.98.61.5/32 # Switzerland | Canton de Vaud | Sunrise GmbH
-212.124.21.228/32 # Russian Federation | Ivanovo Oblast | PJSC Rostelecom
 212.241.83.79/32 # Austria | Oberosterreich | LIWEST Kabelmedien GmbH
 213.49.40.20/32 # Belgium | Wallonia | Proximus NV
 213.65.87.56/32 # Sweden | Vasterbotten County | Telia Company AB
@@ -2093,7 +1920,6 @@
 213.134.244.148/32 # Netherlands | Provincie Gelderland | Solcon Internetdienst...
 213.139.192.37/32 # United States | New York | Clouvider Limited
 213.139.193.246/32 # United States | Illinois | Clouvider Limited
-213.139.195.61/32 # United States | California | Clouvider Limited
 213.145.86.112/32 # United States | New York | Latitude.sh
 213.166.94.36/32 # United States | District of Columbia | HOST TELECOM LTD
 213.188.176.164/32 # Guadeloupe | Guadeloupe | Canal + Telecom SAS
@@ -2120,7 +1946,6 @@
 217.160.248.17/32 # Spain | Madrid | IONOS SE
 217.211.107.207/32 # Sweden | Stockholm County | Telia Company AB
 217.216.86.20/32 # United States | New Jersey | Contabo Inc.
-217.244.65.87/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.244.67.94/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.244.67.118/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
 217.244.68.15/32 # Germany | Nordrhein-Westfalen | Deutsche Telekom AG
@@ -2195,7 +2020,6 @@
 221.232.102.182/32 # China | Hubei Sheng | China Telecom
 221.238.166.214/32 # China | Tianjin Shi | ASN for TIANJIN Provincial Net of CT
 222.69.226.36/32 # China | Shanghai | China Telecom Group
-222.89.131.222/32 # China | Henan Sheng | No.31,Jin-rong Street
 222.93.12.68/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
 222.93.17.128/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
 222.93.19.82/32 # China | Jiangsu Sheng | No.31, Jin-rong Street
@@ -2216,5 +2040,4 @@
 223.108.237.178/32 # China | Jiangsu Sheng | China Mobile Communications Corpor...
 223.122.171.253/32 # Hong Kong | Hong Kong | China Mobile Hong Kong Company Lim...
 223.122.177.253/32 # Hong Kong | Hong Kong | China Mobile Hong Kong Company Lim...
-223.181.41.156/32 # India | Rajasthan | Bharti Airtel Limited
 223.181.47.12/32 # India | Rajasthan | Bharti Airtel Limited
